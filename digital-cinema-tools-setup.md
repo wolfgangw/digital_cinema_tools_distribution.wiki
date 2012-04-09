@@ -1,6 +1,10 @@
-* Install a recent [Ubuntu](http://www.ubuntu.com/download/ubuntu/download) (or another of the many Debian derivatives available). You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as multi-boot directly on your system (recommended).
+A note in advance: The point of this setup script is to spare you the hassle of installing 2 dozens of hard-to-compile and very specific libraries and tools. The setup script will install a couple of Debian/Ubuntu packages and will require root privileges to be able to do it. It drops those privileges immediately after. Everything else will be installed into `.digital_cinema_tools` in your home directory, neat and tidy.
 
-* The setup will take ~ 10 minutes on a 2-core machine. The longest step will be the ruby build, just hang on while it churns along. To start setup open a terminal and type (or, rather, copy and paste it):
+Don't hesitate to [ask](https://github.com/wolfgangw) if you have questions. Better yet: post problems to [the issues tracker](https://github.com/wolfgangw/digital_cinema_tools_distribution/issues) so everyone will benefit.
+
+* Install a recent [Ubuntu](http://www.ubuntu.com/download/ubuntu/download) (or another of the many Debian derivatives available). You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as multi-boot directly on your system (recommended). You can of course run this in your existing installation as well.
+
+* Setup will take ~ 10 minutes on a 2-core machine (the longest step will be the ruby build, just hang on while it churns along). To start setup open a terminal and type (or, rather, copy and paste):
 
 `wget http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
