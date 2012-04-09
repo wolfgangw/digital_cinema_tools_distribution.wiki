@@ -4,7 +4,7 @@ Don't hesitate to [ask](https://github.com/wolfgangw) if you have questions. Bet
 
 * Install a recent [Ubuntu](http://www.ubuntu.com/download/ubuntu/download) (or another of the many Debian derivatives available). You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as multi-boot directly on your system (recommended). You can of course run this in your existing installation as well.
 
-* Setup will take ~ 10 minutes on a 2-core machine (the longest step will be the ruby build, just hang on while it churns along). To start setup open a terminal and type (or, rather, copy and paste):
+* Setup will take ~ 10 minutes on a 2-core machine (the longest step will be the ruby build, just hang on while it churns along). To start the setup open a terminal and type (or, rather, copy and paste):
 
 `wget http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
