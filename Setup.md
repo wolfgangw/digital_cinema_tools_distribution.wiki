@@ -20,8 +20,6 @@ and you're done.
 
 * Setup will take ~ 10 minutes on a 2-core machine (the longest step will be the ruby build, just hang on while it churns along). You don't have to stay around for that time. If required setup will ask early for your (root) password, do its thing and finish off with a message telling you to run `exec $SHELL` (again, if required).
 
-* Don't hesitate to [ask](https://github.com/wolfgangw) if you have questions. Better yet: post problems to [the issues tracker](https://github.com/wolfgangw/digital_cinema_tools_distribution/issues) so everyone will benefit.
-
 * If you don't have a Ubuntu/Debian system: Install one, it's easy.
 
     * Install a recent [Ubuntu](http://www.ubuntu.com/download/ubuntu/download) (or another of the many Debian derivatives available).
@@ -35,5 +33,7 @@ and you're done.
 * The setup script needs to get a lot of stuff over your network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of Debian/Ubuntu packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too.
 
 * The setup script will tell you about any errors and you can safely re-run it when, for example, your network is back up. Type `digital` and hit your `TAB` key to run the setup script again.
+
+* Don't hesitate to [ask](https://github.com/wolfgangw) if you have questions. Better yet: post problems to [the issues tracker](https://github.com/wolfgangw/digital_cinema_tools_distribution/issues) so everyone will benefit.
 
 * Please [let me know](https://github.com/wolfgangw) how setup works for you. Thanks.
