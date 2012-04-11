@@ -14,7 +14,7 @@ and you're done.
 
 * On the first run you will be asked for your (root) password. On Ubuntu systems this is your user password. On other Debian-based systems this would be, well, root's password.
 
-* When finished type `exec $SHELL` (mind the _$_ in $SHELL) in the terminal and hit enter (The setup script will tell you to do that if required).
+* When finished type `exec $SHELL` (mind the `$` in `$SHELL`) in the terminal and hit enter (The setup script will tell you to do that if required).
 
 * The setup script will install a couple of Debian/Ubuntu packages and will require root privileges to do that (it drops those privileges immediately after). Everything else will be installed into `~/.digital_cinema_tools`, neat and tidy. Don't mess around in there or you're on your own.
 
