@@ -1,6 +1,6 @@
 ## Digital Cinema Tools Distribution
 
-I am pleased to announce [digital-cinema-tools-setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup), an easy-to-use setup script to get up and running with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides), [dcp_inspect](https://github.com/wolfgangw/backports#readme) and [a bunch of other useful tools](https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption) related to digital cinema.
+I am pleased to announce [digital-cinema-tools-setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup), an easy-to-use setup script to get up and running with [dcp_inspect](https://github.com/wolfgangw/backports#readme), [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) and [a bunch of other useful tools](https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption) related to digital cinema.
 
 See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to get started.
 
