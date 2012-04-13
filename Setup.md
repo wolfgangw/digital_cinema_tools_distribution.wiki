@@ -8,7 +8,7 @@ When finished run `exec $SHELL` and you're done.
 
 ### Fedora
 
-Open a terminal an run
+Open a terminal and run
 
 `curl -sLO http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
