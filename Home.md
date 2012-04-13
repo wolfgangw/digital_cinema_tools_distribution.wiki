@@ -4,6 +4,8 @@ I am pleased to announce [digital-cinema-tools-setup](https://github.com/wolfgan
 
 See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to get started.
 
+[Get in touch](http://git.io/wolfgangw) for questions and feedback.
+
 Tools included:
 
 * [dcp_inspect](https://github.com/wolfgangw/backports#readme) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes [integrity checks, asset inspection, schema validation, signature and certificate verification and composition summarization](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect). Basically anyone who needs to establish the validity of a digital cinema package can put dcp_inspect to good use.
