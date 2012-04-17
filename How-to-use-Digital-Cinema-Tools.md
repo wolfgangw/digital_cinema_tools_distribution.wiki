@@ -27,6 +27,8 @@ This will build an encrypted digital cinema package:
 
 * `<path to image file>` is just generic notation for the path to a file, like `images/master/foo.tif`
 
+See [cinemaslides' main page](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) for more.
+
 <a name="cinemaslides-kdm"/>
 ### How to generate a KDM for an encrypted package with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
 
