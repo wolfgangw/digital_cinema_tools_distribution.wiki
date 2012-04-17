@@ -1,6 +1,6 @@
 [What is this?](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki)
 
-### Ubuntu/Debian
+### Ubuntu or Debian
 
 Open a terminal and run
 
@@ -19,25 +19,28 @@ When finished run `exec $SHELL` and you're done.
 
 ### Notes
 
-* On the first run you will be asked for your (root) password. On Ubuntu systems this is your user password. On other Debian-based systems this would be, well, root's password.
+* So far this has been tested and confirmed working on
+    * Ubuntu 11.10 Desktop ([32 bits](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bits](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
+    * Debian 6.0.4 Squeezy ([32 bits](http://cdimage.debian.org/debian-cd/6.0.4/i386/iso-cd/debian-6.0.4-i386-netinst.iso)) ([64 bits](http://cdimage.debian.org/debian-cd/6.0.4/amd64/iso-cd/debian-6.0.4-amd64-netinst.iso)) ([Other Debian Downloads](http://www.debian.org/releases/stable/debian-installer/))
+    * Fedora 16 ([32 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/i686/Fedora-16-i686-Live-Desktop.iso)) ([64 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/x86_64/Fedora-16-x86_64-Live-Desktop.iso)) ([Other Fedora Downloads](http://fedoraproject.org/en/get-fedora-options))
+    * Ubuntu 10.04 Desktop: Digital cinema tools are working just fine on 10.04. Installation of Ubuntu 10.04 is not recommended as the distribution is over 2 years old now. Use the more recent 11.10 or even the upcoming 12.04. If for some reason you need to run 10.04 here are the installer links: ([32 bits](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=lts)) ([64 bits](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=lts)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
+
+
+* On the first run you will be asked for your password. This is required to install some basic packages from distribution sources.
 
 * When finished type `exec $SHELL` (mind the `$` in `$SHELL`) in the terminal and hit enter (setup will tell you to do that if required).
 
-* Setup will install a couple of Debian/Ubuntu packages and will require root privileges to do that (it drops those privileges immediately after). Everything else will be installed into `~/.digital_cinema_tools`, neat and tidy. Don't mess around in there or you're on your own.
+* Setup will install a couple of system-wide packages and will require root privileges to do that (it drops those privileges immediately after). Everything else will be installed into `~/.digital_cinema_tools`, neat and tidy. Don't mess around in there or you're on your own.
 
-* Setup will take ~ 10 minutes on a 2-core machine, assuming a contemporary network connection (the longest step will be the ruby build, just hang on while it churns along). You don't have to stay around for that time. If required setup will ask early for your (root) password, do its thing and finish off with a message telling you to run `exec $SHELL` (if required).
+* Setup will take ~ 10 minutes on a 2-core machine, assuming a contemporary network connection (the longest step will be the ruby build, just hang on while it churns along). You don't have to stay around for that time. If required setup will ask early for your password, do its thing and finish off with a message telling you to run `exec $SHELL` (if required).
 
-* If you don't have a Ubuntu/Debian system: Install one, it's easy.
+* If you don't have a linux system: Install one, it's easy.
 
-    * Install a recent [Ubuntu](http://www.ubuntu.com/download/ubuntu/download) (or another of the many Debian derivatives available).
+    * You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms)
 
-        * You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms)
+    * or as multi-boot directly on your system (recommended).
 
-        * or as multi-boot directly on your system (recommended).
-
-* You can start using [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides), [dcp_inspect](https://github.com/wolfgangw/backports#readme) and [a bunch of other useful tools](https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption) now. Type `dcp` and hit your `TAB` key to immediately start getting used to tab completion. Without tab completion life is hell. Really.
-
-* Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of Debian/Ubuntu packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too.
+* Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of Debian/Ubuntu packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too. See the next bullet for what to do in that case.
 
 * Setup will tell you about any errors and you can safely re-run it when, for example, your network is back up. Type `digital` and hit your `TAB` key (this will complete to `digital-cinema-tools-setup`) to run the setup script again.
 
