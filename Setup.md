@@ -19,7 +19,7 @@ When finished run `exec $SHELL` and you're done.
 
 ### Notes
 
-* See [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools)
+* First steps: See [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools)
 
 * So far this setup has been tested successfully on
     * Ubuntu 11.10 Desktop ([32 bits](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bits](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
