@@ -2,7 +2,7 @@
 
 I am pleased to announce [digital-cinema-tools-setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup), an easy-to-use setup script to get up and running with [dcp_inspect](https://github.com/wolfgangw/backports#readme), [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) and [a bunch of other useful tools](https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption) related to digital cinema.
 
-See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to get started.
+See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to install everything required. When you're done see [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools) for a quick guide.
 
 [Get in touch](http://git.io/wolfgangw) for questions and feedback.
 
@@ -14,13 +14,16 @@ Tools included:
 
 * [kdm-decrypt.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key. Useful for testing round-trip.
 
-* [xsd-check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb) will, via Libxml and Nokogiri and in conjunction with [DC related schema files](https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd) schema check Assetmaps, PKLs, CPLs and KDMs.
+* [xsd-check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb) is a stand-alone tool to check Assetmaps, PKLs, CPLs and KDMs. It will report schema errors which in turn you can feed back to the entities who provided you with the files in question.
 
 * Point [dc_crypto_context.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb) at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with [make-dc-certificate-chain.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb). You will want to tweak the code if you intend to use these in production, of course.
 
-* [signature_check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb)
+* [signature_check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb) allows you to quickly check whether a signed digital cinema metafile (PackingList, CompositionPlaylist, KDM) is intact.
 
 * [x509_extract.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb) and [x509_inspect.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb)
+    * [x509_extract.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb) will extract the embedded X.509 certificates from signed digital cinema metafiles.
+    * [x509_inspect.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb) can be used to display information about those X.509 certificates.
 
-* [public_key_thumbprint](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/public_key_thumbprint.rb)
+* [public_key_thumbprint](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/public_key_thumbprint.rb) will generate the thumbprint of the public key embedded in a X.509 certificate. [Stop all engines: There's a buglet in there which will produce different values depending on the ruby version this runs in. Will be fixed tomorrow]
+
 
