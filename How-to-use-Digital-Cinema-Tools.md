@@ -1,7 +1,7 @@
 * [cinemaslides](#cinemaslides)
     * [How to generate a DCP](#cinemaslides-dcp)
     * [How to generate a KDM](#cinemaslides-kdm) (and [how to decrypt its data](#kdm-decrypt))
-* [dcp_inspect](#dcp_inspect)
+* [dcp_inspect](#dcp-inspect)
     * [How to validate and inspect a DCP](#dcp-inspect)
 
 ---
