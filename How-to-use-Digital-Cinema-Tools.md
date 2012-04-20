@@ -1,11 +1,11 @@
-* [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
+* [cinemaslides](#cinemaslides)
     * [How to generate a DCP](#cinemaslides-dcp)
     * [How to generate a KDM](#cinemaslides-kdm) (and [how to decrypt its data](#kdm-decrypt))
-* [dcp_inspect](https://github.com/wolfgangw/backports#readme)
+* [dcp_inspect](#dcp_inspect)
     * [How to validate and inspect a DCP](#dcp-inspect)
 
 ---
-
+<a name="cinemaslides"/>
 <a name="cinemaslides-dcp"/>
 ### How to generate a DCP with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
 
@@ -54,6 +54,8 @@ Run
 ```bash
 dcp_inspect DCP_TEST
 ```
+
+See [Example output from dcp_inspect](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
 
 <a name="kdm-decrypt"/>
 ### How to decrypt a KDM's content
