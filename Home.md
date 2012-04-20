@@ -1,7 +1,5 @@
 ## Digital Cinema Tools Distribution
 
-I am pleased to announce [digital-cinema-tools-setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup), an easy-to-use setup script to get up and running with [dcp_inspect](https://github.com/wolfgangw/backports#readme), [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) and [a bunch of other useful tools](https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption) related to digital cinema.
-
 See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to install everything required. When you're done see [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools) for a quick guide.
 
 [Get in touch](http://git.io/wolfgangw) for questions and feedback.
@@ -24,6 +22,4 @@ Tools included:
     * [x509_extract.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb) will extract the embedded X.509 certificates from signed digital cinema metafiles.
     * [x509_inspect.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb) can be used to display information about those X.509 certificates.
 
-* [public_key_thumbprint](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/public_key_thumbprint.rb) will generate the thumbprint of the public key embedded in a X.509 certificate. [Stop all engines: There's a buglet in there which will produce different values depending on the ruby version this runs in. Will be fixed tomorrow]
-
-
+* [public_key_thumbprint](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/public_key_thumbprint.rb) will generate the thumbprint of the public key embedded in a X.509 certificate.
