@@ -73,7 +73,7 @@ dcp_inspect DCP_TEST -v info
 See [Example output from dcp_inspect](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
 
 <a name="dcp-inspect-exit-codes"/>
-### How to [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s exit codes
+### How to use [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s exit codes
 
 Script exit codes are useful when you need to run a tool in conjunction with other tools and control flow based on the results. [dcp_inspect](https://github.com/wolfgangw/backports#readme) will return these exit codes:
 
