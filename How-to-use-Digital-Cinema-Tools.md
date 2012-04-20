@@ -1,6 +1,6 @@
 * [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
     * [How to generate a DCP](#cinemaslides-dcp)
-    * [How to generate a KDM](#cinemaslides-kdm) (and [how to decrypt it](#kdm-decrypt))
+    * [How to generate a KDM](#cinemaslides-kdm) (and [how to decrypt its data](#kdm-decrypt))
 * [dcp_inspect](https://github.com/wolfgangw/backports#readme)
     * [How to validate and inspect a DCP](#dcp-inspect)
 
