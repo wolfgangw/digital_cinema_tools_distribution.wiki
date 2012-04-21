@@ -1,6 +1,6 @@
 [What is this?](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki)
 
-### Ubuntu or Debian
+### Ubuntu / Debian / openSUSE
 
 Open a terminal and run
 
@@ -25,6 +25,7 @@ When finished run `exec $SHELL` and you're done.
     * Ubuntu 11.10 Desktop
     * Debian 6.0.4 Squeezy
     * Fedora 16
+    * openSUSE 12.1
     * Ubuntu 10.04 Desktop: Digital cinema tools are working just fine on 10.04. Installation of Ubuntu 10.04 is not recommended, though, as the distribution is over 2 years old now. Use the more recent 11.10 or the upcoming 12.04.
 
 * On the first run you will be asked for your password. This is required to install some basic packages from distribution sources.
@@ -40,6 +41,7 @@ When finished run `exec $SHELL` and you're done.
     * Ubuntu 11.10 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
     * Debian 6.0.4 Squeezy ([32 bit](http://cdimage.debian.org/debian-cd/6.0.4/i386/iso-cd/debian-6.0.4-i386-netinst.iso)) ([64 bit](http://cdimage.debian.org/debian-cd/6.0.4/amd64/iso-cd/debian-6.0.4-amd64-netinst.iso)) ([Other Debian Downloads](http://www.debian.org/releases/stable/debian-installer/))
     * Fedora 16 ([32 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/i686/Fedora-16-i686-Live-Desktop.iso)) ([64 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/x86_64/Fedora-16-x86_64-Live-Desktop.iso)) ([Other Fedora Downloads](http://fedoraproject.org/en/get-fedora-options))
+    * openSUSE 12.1 ([Downloads](http://software.opensuse.org/121/en))
     * Ubuntu 10.04 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=lts)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=lts)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
 
 
