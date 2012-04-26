@@ -19,7 +19,7 @@ cinemaslides -t dcp -o DCP_TEST --encrypt -x cut,1 <path to an image file> <path
 
 This will build an encrypted digital cinema package: 
 
-* `-t dcp` (or `--type dcp`) means that you want to make a DCP.
+* `-t dcp` (or `--type dcp`) tells cinemaslides to make a DCP (instead of a `preview` or `fullpreview`).
 
 * `-o DCP_TEST` (or `--dcp-out DCP_TEST`) specifies the final output location of the DCP.
 
@@ -57,7 +57,7 @@ Run
 dcp_inspect DCP_TEST
 ```
 
-for a full-blown report about `DCP_TEST`.
+for a full-blown report about the package in `DCP_TEST`. See [Examples](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
 
 <a name="dcp-inspect-verbosity"/>
 ### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s verbosity
@@ -99,6 +99,6 @@ Run
 kdm-decrypt.rb <path to KDM file> $CINEMACERTSTORE/leaf.key
 ```
 
-where `<path to KDM file>` would be the path to the KDM generated above. This will of course only work [if you targeted the KDM at your own public key certificate](#cinemaslides-kdm).
+where `<path to KDM file>` would be the path to the KDM generated above. This will of course only work [if you targeted the KDM at your own public key certificate](#cinemaslides-kdm) (`$CINEMACERTSTORE/leaf.signed.pem` in this case).
 
-Like always with long paths or filenames: Use tab completion in your terminal to avoid typos (never ever literally type in a UUID, one of those long numbers which will show up in digital cinema filenames): Type `k_` and hit `TAB`.
+Like always with long paths or filenames: Use tab completion in your terminal to avoid typos (never ever literally type in a UUID, one of those long numbers which will show up in digital cinema filenames): Type `k_` and hit `TAB` to let bash automatically complete to the KDMs (long) filename.
