@@ -14,7 +14,7 @@ Open a terminal and run
 
 `curl -sLO http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-Mind the `&&` in there and the `sLO` switches (that's a capital `O`, not a zero).
+Mind the `&&` and the `sLO` switches (that's a capital `O`, not a zero).
 When finished run `exec $SHELL` and you're done.
 
 ### Notes
