@@ -6,7 +6,7 @@ Open a terminal and run
 
 `wget http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-When finished run `exec $SHELL` and you're done.
+Mind the `&&` in there. When finished run `exec $SHELL` and you're done.
 
 ### Fedora
 
@@ -14,7 +14,7 @@ Open a terminal and run
 
 `curl -sLO http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-Mind the `sLO` switches (that's a capital `O`, not a zero).
+Mind the `&&` in there and the `sLO` switches (that's a capital `O`, not a zero).
 When finished run `exec $SHELL` and you're done.
 
 ### Notes
