@@ -21,9 +21,9 @@ When finished run `exec $SHELL` and you're done.
 
 * First steps: See [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools)
 
-* So far this setup has been tested successfully on
-    * Ubuntu 12.04 Desktop (Beta 2) and 11.10 Desktop
-    * Debian 6.0.4 Squeezy
+* So far this setup has been tested successfully on the 32bit variants of
+    * Ubuntu 12.04 Desktop and 11.10 Desktop
+    * Debian 6.0.4 (Squeezy)
     * Fedora 16
     * openSUSE 12.1
     * Ubuntu 10.04 Desktop: Digital cinema tools are working just fine on 10.04. Installation of Ubuntu 10.04 is not recommended, though, as the distribution is over 2 years old now. Use the more latest 12.04 instead.
