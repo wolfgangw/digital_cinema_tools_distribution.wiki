@@ -62,13 +62,13 @@ for a full-blown report about the package in `DCP_TEST`. See [Examples](https://
 <a name="dcp-inspect-verbosity"/>
 ### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s verbosity
 
-The default verbositiy level of [dcp_inspect](https://github.com/wolfgangw/backports#readme) is quite chatty. If you don't care for lots of UUIDs etc. flashing by use the `--verbosity` (or `-v`) switch with one of `quiet`, `info`, `errors` or `debug` like
+The default verbositiy level of [dcp_inspect](https://github.com/wolfgangw/backports#readme) is quite chatty. If you don't care for lots of UUIDs etc. flashing by use `--v info` (or `--verbosity info`). Other options are `quiet`, `errors` and `debug`.
 
 ```bash
 dcp_inspect DCP_TEST -v info
 ```
 
-[dcp_inspect](https://github.com/wolfgangw/backports#readme) will always return proper exit codes so you can include it in scripted environments like automated testing ([How to use dcp_inspect's exit codes](#dcp-inspect-exit-codes)).
+[dcp_inspect](https://github.com/wolfgangw/backports#readme) will return proper exit codes so you can include it in scripted environments like automated testing ([How to use dcp_inspect's exit codes](#dcp-inspect-exit-codes)). Use `-v quiet` and check `$?`.
 
 See [Example output from dcp_inspect](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
 
