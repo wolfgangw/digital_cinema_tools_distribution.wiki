@@ -1,13 +1,18 @@
 * [cinemaslides](#cinemaslides)
     * [How to generate a DCP](#cinemaslides-dcp)
     * [How to generate a KDM](#cinemaslides-kdm) (and [how to decrypt its data](#kdm-decrypt))
+    * [How to generate a preview](#cinemaslides-preview)
 * [dcp_inspect](#dcp-inspect)
-    * [How to validate and inspect a DCP](#dcp-inspect)
+    * [How to validate and inspect a DCP](#dcp-inspect-basic)
     * [How to control dcp_inspect's verbosity](#dcp-inspect-verbosity)
     * [How to use dcp_inspect's exit codes](#dcp-inspect-exit-codes)
+* [kdm-decrypt.rb](#kdm-decrypt)
+    * [How to decrypt a KDM's content](#kdm-decrypt)
 
 ---
 <a name="cinemaslides"/>
+## [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
+
 <a name="cinemaslides-dcp"/>
 ### How to generate a DCP with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
 
@@ -48,7 +53,28 @@ cinemaslides --kdm --cpl DCP_TEST/cpl_<long number>_.xml --target $CINEMACERTSTO
 
 * `--start 1` will set the start of the KDM's validity period to `1 day from now`. We use `1 day from now` here to ensure that if you run this immediately after [installing](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) cinemaslides will not complain about overlapping validity of the KDM signer's certificate and the requested KDM validity (There are extensive checks in place to make sure the generated KDM is valid and will be accepted by servers, Matrjoschka validity periods being crucial here).
 
+<a name="cinemaslides-preview"/>
+### How to generate a preview with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
+
+Run
+
+```bash
+cinemaslides --type preview <path to an image file> <path to another image file> <path to an audio file>
+```
+for a half-size sequence preview (faster to generate) or
+
+```bash
+cinemaslides --type fullpreview [...]
+```
+
+for a full-sized preview (slower to generate).
+
+[cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) knows 3 sequence types: `preview`, `fullpreview` and `dcp`.
+
 <a name="dcp-inspect"/>
+## [dcp_inspect](https://github.com/wolfgangw/backports#readme)
+
+<a name="dcp-inspect-basic"/>
 ### How to validate and inspect a DCP with [dcp_inspect](https://github.com/wolfgangw/backports#readme)
 
 Run
@@ -91,6 +117,8 @@ and
 The latter 2 shouldn't occur but if they do your installation is borked. Rerun `digital-cinema-tools-setup` to repair.
 
 <a name="kdm-decrypt"/>
+## kdm-decrypt.rb
+
 ### How to decrypt a KDM's content
 
 Run
