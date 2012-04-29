@@ -14,7 +14,7 @@
 Open a terminal and run
 
 ```bash
-cinemaslides -t dcp -o DCP_TEST --encrypt -x cut,1 <path to an image file> <path to an audio file>
+cinemaslides -t dcp -o DCP_TEST --encrypt -x cut,10 --audio-fade 0,4 <path to an image file> <path to another image file> <path to an audio file>
 ```
 
 This will build an encrypted digital cinema package: 
@@ -25,11 +25,11 @@ This will build an encrypted digital cinema package:
 
 * `--encrypt` will tell cinemaslides to encrypt all generated trackfiles.
 
-* `-x cut,1` (or `--transition-and-timing cut,1`) means the transition between 2 adjacent images will be a simple cut and each image will last for 1 second. Mind `cut,1` which has no spaces between `cut` and `,` and `1`
+* `-x cut,10` (or `--transition-and-timing cut,10`) means the transition between 2 adjacent images will be a simple cut and each image will last for 10 seconds. Mind `cut,10` which has no spaces between `cut` and `,` and `10`. The other transition options are `fade,<in time>,<hold time>,<out time>` (like `fade,1,5,1`) and `crossfade,<cross time>,<hold time>` (like `crossfade,3.5,5.0`)
 
 * `<path to image file>` is just generic notation for the path to a file, like `images/master/foo.tif`
 
-See [cinemaslides' main page](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) for more.
+Say `cinemaslides --help` for all possible options (There are a lot, you don't need each and every one). See [cinemaslides' main page](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) for more.
 
 <a name="cinemaslides-kdm"/>
 ### How to generate a KDM for an encrypted package with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
