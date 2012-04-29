@@ -1,14 +1,16 @@
 ## Digital Cinema Tools Distribution
 
+Hi and welcome.
+
 See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to install everything required. When you're done see [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools) for a quick guide.
 
 [Get in touch](http://git.io/wolfgangw) for questions and feedback.
 
 Tools included:
 
-* [dcp_inspect](https://github.com/wolfgangw/backports#readme) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes [integrity checks, asset inspection, schema validation, signature and certificate verification and composition summarization](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect). Basically anyone who needs to establish the validity of a digital cinema package can put dcp_inspect to good use.
+* [dcp_inspect](https://github.com/wolfgangw/backports#readme) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes [integrity checks, asset inspection, schema validation, signature and certificate verification and composition summarization](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect). Basically anyone who needs an overview or needs to establish the validity of a digital cinema package can put [dcp_inspect](https://github.com/wolfgangw/backports#readme) to good use.
 
-* [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides): An app to create DCP slideshows. The proof-of-concept code for building encrypted packages and KDMs with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) is well-tested and stable. If you check it out please consider contributing test reports to [Testing encrypted DCPs and KDMs](https://github.com/wolfgangw/digital_cinema_tools/wiki/Testing-encrypted-DCPs-and-KDMs), a server matrix which lists feedback on ingest and playback of encrypted (and signed) packages and KDMs made with open source tools.
+* [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) is an app to create DCP slideshows. The proof-of-concept code for building encrypted packages and KDMs with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) is well-tested and stable. If you check it out please consider contributing test reports to [Testing encrypted DCPs and KDMs](https://github.com/wolfgangw/digital_cinema_tools/wiki/Testing-encrypted-DCPs-and-KDMs), a server matrix which lists feedback on ingest and playback of encrypted (and signed) packages and KDMs made with open source tools.
 
 * [kdm-decrypt.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key. Useful for testing round-trip.
 
