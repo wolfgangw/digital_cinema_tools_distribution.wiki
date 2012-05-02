@@ -46,9 +46,11 @@ When finished run `exec $SHELL` and you're done.
 
 
 
-* Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of Debian/Ubuntu packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too. See the next bullet for what to do in that case.
+* Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of distribution packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too. See the next bullet for what to do in that case.
 
 * Setup will tell you about any errors and you can safely re-run it when, for example, your network is back up. Type `digital` and hit your `TAB` key (this will complete to `digital-cinema-tools-setup`) to run the setup script again.
+
+* Run `digital-cinema-tools-setup` to keep the installed tools up-to-date.
 
 * Don't hesitate to [ask](https://github.com/wolfgangw) if you have questions. Better yet: post problems to [the issues tracker](https://github.com/wolfgangw/digital_cinema_tools_distribution/issues) so everyone will benefit.
 
