@@ -26,7 +26,7 @@ When finished run `exec $SHELL` and you're done.
     * Debian 6.0.4 (Squeezy)
     * Fedora 16
     * openSUSE 12.1
-    * Ubuntu 10.04 Desktop: Digital cinema tools are working just fine on 10.04. Installation of Ubuntu 10.04 is not recommended, though, as the distribution is over 2 years old now. Use the more latest 12.04 instead.
+    * Ubuntu 10.04 Desktop: Digital cinema tools are working just fine on 10.04. Installation of Ubuntu 10.04 is not recommended, though, as the distribution is over 2 years old now. Use the latest 12.04 instead.
 
 * On the first run you will be asked for your password. This is required to install some basic packages from distribution sources.
 
