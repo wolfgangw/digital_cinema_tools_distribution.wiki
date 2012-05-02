@@ -21,7 +21,7 @@ When finished run `exec $SHELL` and you're done.
 
 * First steps: See [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools)
 
-* So far this setup has been tested successfully on the 32bit variants of
+* So far this setup has been tested successfully on
     * Ubuntu 12.04 Desktop and 11.10 Desktop
     * Debian 6.0.4 (Squeezy)
     * Fedora 16
@@ -38,7 +38,7 @@ When finished run `exec $SHELL` and you're done.
 
 * If you don't have a linux system: Install one, it's easy. You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as multi-boot directly on your system (recommended):
 
-    * Ubuntu 11.10 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
+    * Ubuntu 12.04 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
     * Debian 6.0.4 Squeezy ([32 bit](http://cdimage.debian.org/debian-cd/6.0.4/i386/iso-cd/debian-6.0.4-i386-netinst.iso)) ([64 bit](http://cdimage.debian.org/debian-cd/6.0.4/amd64/iso-cd/debian-6.0.4-amd64-netinst.iso)) ([Other Debian Downloads](http://www.debian.org/releases/stable/debian-installer/))
     * Fedora 16 ([32 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/i686/Fedora-16-i686-Live-Desktop.iso)) ([64 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/x86_64/Fedora-16-x86_64-Live-Desktop.iso)) ([Other Fedora Downloads](http://fedoraproject.org/en/get-fedora-options))
     * openSUSE 12.1 ([Downloads](http://software.opensuse.org/121/en))
