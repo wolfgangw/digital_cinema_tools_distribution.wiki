@@ -36,7 +36,7 @@ When finished run `exec $SHELL` and you're done.
 
 * Setup will take ~ 10 minutes on a 2-core machine, assuming a contemporary network connection (the longest step will be the ruby build, just hang on while it churns along). You don't have to stay around for that time. If required setup will ask early for your password, do its thing and finish off with a message telling you to run `exec $SHELL` (if required).
 
-* If you don't have a linux system: Install one, it's easy. You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as multi-boot directly on your system (recommended):
+* If you don't have a linux system: Install one, it's easy. You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as a parallel boot option, next to your Other OS's (recommended):
 
     * Ubuntu 12.04 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
     * Debian 6.0.4 Squeezy ([32 bit](http://cdimage.debian.org/debian-cd/6.0.4/i386/iso-cd/debian-6.0.4-i386-netinst.iso)) ([64 bit](http://cdimage.debian.org/debian-cd/6.0.4/amd64/iso-cd/debian-6.0.4-amd64-netinst.iso)) ([Other Debian Downloads](http://www.debian.org/releases/stable/debian-installer/))
