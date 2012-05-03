@@ -42,9 +42,6 @@ When finished run `exec $SHELL` and you're done.
     * Debian 6.0.4 Squeezy ([32 bit](http://cdimage.debian.org/debian-cd/6.0.4/i386/iso-cd/debian-6.0.4-i386-netinst.iso)) ([64 bit](http://cdimage.debian.org/debian-cd/6.0.4/amd64/iso-cd/debian-6.0.4-amd64-netinst.iso)) ([Other Debian Downloads](http://www.debian.org/releases/stable/debian-installer/))
     * Fedora 16 ([32 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/i686/Fedora-16-i686-Live-Desktop.iso)) ([64 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/x86_64/Fedora-16-x86_64-Live-Desktop.iso)) ([Other Fedora Downloads](http://fedoraproject.org/en/get-fedora-options))
     * openSUSE 12.1 ([Downloads](http://software.opensuse.org/121/en))
-    * Ubuntu 10.04 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=lts)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=lts)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
-
-
 
 * Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of distribution packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too. See the next bullet for what to do in that case.
 
