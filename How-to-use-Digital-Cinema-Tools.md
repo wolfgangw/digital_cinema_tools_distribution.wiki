@@ -19,20 +19,22 @@
 Open a terminal and run
 
 ```bash
-cinemaslides -t dcp -o DCP_TEST --encrypt -x cut,10 --audio-fade 0,4 <path to an image file> <path to another image file> <path to an audio file>
+cinemaslides -t dcp -o DCP_TEST -x cut,10 --audio-fade 0,4 <path to an image file> <path to another image file> <path to an audio file>
 ```
 
-This will build an encrypted digital cinema package: 
+This will build a digital cinema package: 
 
 * `-t dcp` (or `--type dcp`) tells cinemaslides to make a DCP (instead of a `preview` or `fullpreview`).
 
 * `-o DCP_TEST` (or `--dcp-out DCP_TEST`) specifies the final output location of the DCP.
 
-* `--encrypt` will tell cinemaslides to encrypt all generated trackfiles.
-
 * `-x cut,10` (or `--transition-and-timing cut,10`) means the transition between 2 adjacent images will be a simple cut and each image will last for 10 seconds. Mind `cut,10` which has no spaces between `cut` and `,` and `10`. The other transition options are `fade,<in time>,<hold time>,<out time>` (like `fade,1,5,1`) and `crossfade,<cross time>,<hold time>` (like `crossfade,3.5,5.0`)
 
+* `--audio-fade 0,4` will fade in sound for `0` seconds and fade out sound at the end of the composition for `4` seconds.
+
 * `<path to image file>` is just generic notation for the path to a file, like `images/master/foo.tif`
+
+Add `--encrypt` to generate an encrypted DCP. Content keys will be stored in plaintext in `$CINEMASLIDESDIR/keys`. When generating KDMs [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) will pick up content keys from there.
 
 Say `cinemaslides --help` for all possible options (There are a lot, you don't need each and every one). See [cinemaslides' main page](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) for more.
 
