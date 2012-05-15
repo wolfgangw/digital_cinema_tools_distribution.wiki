@@ -4,10 +4,13 @@
     * [How to generate a preview](#cinemaslides-preview)
 * [dcp_inspect](#dcp-inspect)
     * [How to validate and inspect a DCP](#dcp-inspect-basic)
+    * [How to read and interpret dcp_inspect's error messages](#dcp-inspect-errors)
     * [How to control dcp_inspect's verbosity](#dcp-inspect-verbosity)
     * [How to use dcp_inspect's exit codes](#dcp-inspect-exit-codes)
 * [kdm-decrypt.rb](#kdm-decrypt)
     * [How to decrypt a KDM's content](#kdm-decrypt)
+* [Miscellaneous](#misc)
+    * [How to keep digital cinema tools up-to-date](#dct-update)
 
 ---
 <a name="cinemaslides"/>
@@ -87,6 +90,33 @@ dcp_inspect DCP_TEST
 
 for a full-blown report about the package in `DCP_TEST`. See [Examples](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
 
+<a name="dcp-inspect-errors"/>
+### How to read and interpret [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s error messages
+
+There are 2 answers: One is short and simple. The other is not short and a little less simple.
+
+Here's the short answer:
+
+* If you get Schema errors go ask the authors/vendors of the DCP authoring tool to fix those. The examined package might still play fine on a digital cinema system. But you can't rely on it.
+
+* All other errors will quite likely mean that the examined package won't play. Go ask the packager to fix these issues.
+
+Here's the long answer:
+
+Depending on your point of view a DCP (Digital Cinema Package) is either simple or complex: A bunch of files is mapped to numbers, collected and listed in a package and referenced by a playlist. Digital cinema systems will do their best to extract all critical information whenever a user hits _Play_. Elegant and simple indeed, no rocket science involved.
+
+But of course, as with many apparently simple systems, _le bon Dieu est dans le détail_:
+
+DCP trackfiles (pictures, sound, timed text) are wrapped in a thoroughly specified MXF container variant. Every bit, every number, every index entry in there has to be just right. The widely used [asdcplib](http://www.cinecert.com/asdcplib/) will hide away all the gory details. But once implementors steer off that track results might be up for grabs.
+
+The descriptive infrastructure used in a DCP is written in XML. XML is a very flexible language and [there is more than one way to say](http://en.wikipedia.org/wiki/There%27s_more_than_one_way_to_do_it) whatever you want to express with it. Flexibility can turn into quicksand fast, though. Thus the inventors came up with Document Type definitions and later on [XML Schema](http://www.w3.org/TR/xmlschema-1/) which allow to constrain any given XML template. The XML infrastructure used in digital cinema is well-defined through a set of XML Schema definitions and that should be the end of that story.
+
+Alas, it ain't that easy: One can think of the development of digital cinema up to this day as one huge transition. Early systems went out to the field while the required standards were not complete/balloted/published yet. Once out there those systems had to be upgraded whenever significant spec changes occurred (if possible at all). On the other hand the specification process had to keep legacy systems in mind whenever the standards in progress were amended and modified. It really is quite impressive that we have the (mostly) working systems we have today.
+
+The whole back and forth led to a bouquet of implementation variants, quirks and bad habits: Some systems will validate XML/MXF laxly or not at all and accept all kinds of creative packages (with undefined results). Others will do full validation and reject problematic packages entirely.
+
+[tbc ...]
+
 <a name="dcp-inspect-verbosity"/>
 ### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s verbosity
 
@@ -99,6 +129,11 @@ dcp_inspect DCP_TEST -v info
 [dcp_inspect](https://github.com/wolfgangw/backports#readme) will return proper exit codes so you can include it in scripted environments like automated testing ([How to use dcp_inspect's exit codes](#dcp-inspect-exit-codes)). Use `-v quiet` and check `$?`.
 
 See [Example output from dcp_inspect](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
+
+<a name="dcp-inspect-author-verbosity"/>
+### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s author's verbosity
+
+Every once in a while [Lu](http://wolfgangw.github.com/lu.html) tells me to shut it.
 
 <a name="dcp-inspect-exit-codes"/>
 ### How to use [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s exit codes
@@ -132,3 +167,19 @@ kdm-decrypt.rb <path to KDM file> $CINEMACERTSTORE/leaf.key
 where `<path to KDM file>` would be the path to the KDM generated above. This will of course only work [if you targeted the KDM at your own public key certificate](#cinemaslides-kdm) (`$CINEMACERTSTORE/leaf.signed.pem` in this case).
 
 Like always with long paths or filenames: Use tab completion in your terminal to avoid typos (never ever literally type in a UUID, one of those long numbers which will show up in digital cinema filenames): Type `k_` and hit `TAB` to let bash automatically complete to the KDMs (long) filename.
+
+<a name="misc"/>
+## Miscellaneous
+
+<a name="dct-update"/>
+### How to keep [digital cinema tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki) up-to-date
+
+Run
+
+```bash
+digital-cinema-tools-setup
+```
+
+in a terminal. The setup script will check if there are updates in the repository and install them for you.
+
+My development model is not focused on point releases so you want to update every once in a while to get the latest and greatest.
