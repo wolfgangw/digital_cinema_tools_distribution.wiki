@@ -95,13 +95,13 @@ for a full-blown report about the package in `DCP_TEST`. See [Examples](https://
 
 There are 2 answers: One is short and simple. The other is not short and a little less simple.
 
-Here's the short answer:
+#### Here's the short answer:
 
 * If you get Schema errors go ask the authors/vendors of the DCP authoring tool to fix those. The examined package might still play fine on a digital cinema system. But you can't rely on it.
 
 * All other errors will quite likely mean that the examined package won't play. Go ask the packager to fix these issues.
 
-Here's the long answer:
+#### Here's the long answer:
 
 Depending on your point of view a DCP (Digital Cinema Package) is either simple or complex: A bunch of files is mapped to numbers, collected and listed in a package and referenced by a playlist. Digital cinema systems will do their best to extract all critical information whenever a user hits _Play_. Elegant and simple indeed, no rocket science involved.
 
@@ -111,9 +111,11 @@ DCP trackfiles (pictures, sound, timed text) are wrapped in a thoroughly specifi
 
 The descriptive infrastructure used in a DCP is written in XML. XML is a very flexible language and [there is more than one way to say](http://en.wikipedia.org/wiki/There%27s_more_than_one_way_to_do_it) whatever you want to express with it. Flexibility can turn into quicksand fast, though. Thus the inventors came up with Document Type definitions and later on [XML Schema](http://www.w3.org/TR/xmlschema-1/) which allow to constrain any given XML template. The XML infrastructure used in digital cinema is well-defined through a set of XML Schema definitions and that should be the end of that story.
 
-Alas, it ain't that easy: One can think of the development of digital cinema up to this day as one huge transition. Early systems went out to the field while the required standards were not complete/balloted/published yet. Once out there those systems had to be upgraded whenever significant spec changes occurred (if possible at all). On the other hand the specification process had to keep legacy systems in mind whenever the standards in progress were amended and modified. It really is quite impressive that we have the (mostly) working systems we have today.
+Alas, it ain't that easy: One can think of the development of digital cinema up to this day as one huge transition. Early systems went out to the field while the required standards were not complete/balloted/published yet. Once out there those systems had to be upgraded whenever significant spec changes occurred (if possible at all). On the other hand the specification process had to keep legacy systems in mind whenever the standards in progress were amended and modified. It is a fascinating bootstrapping process (some call it _a scary ride_). And it really is quite an impressive achievement that we have the (mostly) working systems we have today.
 
-The whole back and forth led to a bouquet of implementation variants, quirks and bad habits: Some systems will validate XML/MXF laxly or not at all and accept all kinds of creative packages (with undefined results). Others will do full validation and reject problematic packages entirely.
+This back and forth led to a bouquet of implementation variants, quirks and bad habits, though: Some systems will validate XML/MXF laxly or not at all and accept all kinds of creative packages (with undefined results). Others will do full validation and reject problematic packages entirely. Some systems will fail the intended validation in part, some in large parts.
+
+Some packaging facilities have collected all those quirks and oddities and turned them into bad habits. They are cherishing their collection of _trade secrets_ and produce packages that won't match specifications, won't pass XML Schema validation and yet play fine on most installations. _So what's the big deal then?_, you may ask.
 
 [tbc ...]
 
