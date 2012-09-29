@@ -58,6 +58,8 @@ cinemaslides --kdm --cpl DCP_TEST/cpl_<long number>_.xml --target $CINEMACERTSTO
 
 * `--start 1` will set the start of the KDM's validity period to `1 day from now`. We use `1 day from now` here to ensure that if you run this immediately after [installing](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) cinemaslides will not complain about overlapping validity of the KDM signer's certificate and the requested KDM validity (There are extensive checks in place to make sure the generated KDM is valid and will be accepted by servers, Matrjoschka validity periods being crucial here).
 
+* Keep in mind that this will work only with [cinemaslides'](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) plaintext keystore. Storing content keys in plaintext is of course not suited for production. But it is good enough for demonstration purposes which is the point of this excercise.
+
 <a name="cinemaslides-preview"/>
 ### How to generate a preview with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides)
 
