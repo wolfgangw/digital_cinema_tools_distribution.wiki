@@ -165,7 +165,7 @@ The latter 2 shouldn't occur but if they do your installation is borked. Rerun `
 Run
 
 ```bash
-kdm-decrypt.rb <path to KDM file> $CINEMACERTSTORE/leaf.key
+kdm-decrypt.rb <path to KDM file> <path to RSA private key file>
 ```
 
 where `<path to KDM file>` would be the path to the KDM generated above. This will of course only work [if you targeted the KDM at your own public key certificate](#cinemaslides-kdm) (`$CINEMACERTSTORE/leaf.signed.pem` in this case).
