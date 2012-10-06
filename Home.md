@@ -12,7 +12,7 @@ Tools included:
 
 * [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) is an app to create DCP slideshows. The proof-of-concept code for building encrypted packages and KDMs with [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) is well-tested and stable. If you check it out please consider contributing test reports to [Testing encrypted DCPs and KDMs](https://github.com/wolfgangw/digital_cinema_tools/wiki/Testing-encrypted-DCPs-and-KDMs), a server matrix which lists feedback on ingest and playback of encrypted (and signed) packages and KDMs made with open source tools.
 
-* [kdm-decrypt.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key. Useful for testing round-trip.
+* [kdm-decrypt.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key. Useful for testing round-trip.
 
 * [xsd-check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb) is a stand-alone tool to check Assetmaps, PKLs, CPLs and KDMs. It will report schema errors which in turn you can feed back to the entities who provided you with the files in question.
 
