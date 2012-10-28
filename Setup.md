@@ -22,7 +22,7 @@ When finished run `exec $SHELL` and you're done.
 * First steps: See [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools)
 
 * So far this setup has been tested successfully on
-    * Ubuntu 12.04 Desktop and 11.10 Desktop
+    * Ubuntu 12.10, 12.04 and 11.10 (all Desktop variants)
     * Debian 6.0.4 (Squeezy)
     * Fedora 16
     * openSUSE 12.1
