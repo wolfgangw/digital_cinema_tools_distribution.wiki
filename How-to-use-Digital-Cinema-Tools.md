@@ -4,6 +4,7 @@
     * [How to generate a preview](#cinemaslides-preview)
 * [dcp_inspect](#dcp-inspect)
     * [How to validate and inspect a DCP](#dcp-inspect-basic)
+    * [Tips](#dcp-inspect-tips)
     * [How to read and interpret dcp_inspect's error messages](#dcp-inspect-errors)
     * [How to control dcp_inspect's verbosity](#dcp-inspect-verbosity)
     * [How to use dcp_inspect's exit codes](#dcp-inspect-exit-codes)
@@ -91,6 +92,21 @@ dcp_inspect DCP_TEST
 ```
 
 for a full-blown report about the package in `DCP_TEST`. See [Examples](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
+
+<a name="dcp-inspect-tips"/>
+### Tips
+
+* When run without any options [dcp_inspect](https://github.com/wolfgangw/backports#readme) will perform full-on integrity checks, including the costly hash checks. Meaning it will have to churn through dozens if not a couple hundreds of Gigabytes. That takes time (upto ~ 1 hour). Sometimes all you want is a quick overview of what the compositions in a package are made up of. In that case use the ```--no-hash```option:
+
+```bash
+dcp_inspect --no-hash DCP_TEST
+```
+
+* Standalone version packages might not include some or all of the assets a VF CPL references. If run on the VF package alone [dcp_inspect](https://github.com/wolfgangw/backports#readme) will report errors regarding these _missing_ assets. If you have the OV and the VF package sitting next to each other you can use the ```--as-asset-store``` option to merge all mapped assets and check if the VF references will be satisfied:
+
+```bash
+dcp_inspect --as-asset-store DCP_TEST
+```
 
 <a name="dcp-inspect-errors"/>
 ### How to read and interpret [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s error messages
