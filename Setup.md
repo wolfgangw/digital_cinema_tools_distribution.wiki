@@ -49,7 +49,7 @@ When finished run `exec $SHELL` and you're done.
 
 * On a bad day `digital-cinema-tools-setup` will of course eat your cat. Meaning given the heterogeneous nature of OS environments things can and will fail, usually in the least convenient moment. It's safe to assume though that the worst thing likely to happen is that parts of the digital cinema tools installation will simply not work. A growing number of people tell me it's working just fine. _Your mileage may vary_.
 
-* Run `digital-cinema-tools-setup` to keep the installed tools up-to-date.
+* Every now and then run `digital-cinema-tools-setup` to keep the installed tools up-to-date.
 
 * Don't hesitate to [ask](https://github.com/wolfgangw) if you have questions. Better yet: post problems to [the issues tracker](https://github.com/wolfgangw/digital_cinema_tools_distribution/issues) so everyone will benefit.
 
