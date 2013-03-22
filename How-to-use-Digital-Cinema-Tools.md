@@ -96,13 +96,21 @@ for a full-blown report about the package in `DCP_TEST`. See [Examples](https://
 <a name="dcp-inspect-tips"/>
 ### Tips
 
-* When run without any options [dcp_inspect](https://github.com/wolfgangw/backports#readme) will perform full-on integrity checks, including the costly hash checks. Meaning it will have to churn through dozens if not a couple hundreds of Gigabytes. That takes time (upto ~ 1 hour). Sometimes all you want is a quick overview of what the compositions in a package are made up of. In that case use the ```--no-hash```option:
+* When run without any options [dcp_inspect](https://github.com/wolfgangw/backports#readme) will perform full-on integrity checks, including the costly hash checks. Meaning it will have to churn through dozens if not a couple hundreds of Gigabytes. That takes time. Sometimes all you want is a quick overview of what the compositions in a package are made up of. In that case use the ```--no-hash```option:
 
 ```bash
 dcp_inspect --no-hash DCP_TEST
 ```
 
-* Standalone version packages might not include some or all of the assets a VF CPL references. If run on the VF package alone [dcp_inspect](https://github.com/wolfgangw/backports#readme) will report errors regarding these _missing_ assets. If you have the OV and the VF package sitting next to each other you can use the ```--as-asset-store``` option to merge all mapped assets and check if the VF references will be satisfied:
+* Use the ```--hash-limit``` option when you can't afford to spend an hour on checking large assets but still would like to check as much as possible (CPLs, sound assets, subtitle trackfiles, fonts and images):
+
+```bash
+dcp_inspect --hash-limit 10GB DCP_TEST
+```
+
+Here dcp_inspect will skip hash checks for assets which are bigger than 10 GB. Use a number and an optional symbol (```KB```, ```MB```, ```GB```) to set the limit. Thanks to Mattias Mattsson for suggesting the feature.
+
+* Standalone version packages might not include some or all of the assets a VF CPL references. If run on the VF package alone [dcp_inspect](https://github.com/wolfgangw/backports#readme) will report errors regarding these missing assets. If you have the OV and the VF package sitting next to each other you can use the ```--as-asset-store``` option to merge all mapped assets and check if the VF references will be satisfied:
 
 ```bash
 dcp_inspect --as-asset-store DCP_TEST
