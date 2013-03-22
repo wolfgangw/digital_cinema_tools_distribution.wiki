@@ -210,4 +210,4 @@ digital-cinema-tools-setup
 
 in a terminal. The setup script will check if there are updates in the repository and install them for you.
 
-My development model is not focused on point releases so you want to update every once in a while to get the latest and greatest.
+I don't do point releases so you want to update every once in a while to get the latest and greatest.
