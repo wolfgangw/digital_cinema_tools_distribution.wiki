@@ -108,13 +108,15 @@ dcp_inspect --no-hash DCP_TEST
 dcp_inspect --hash-limit 10GB DCP_TEST
 ```
 
-Here dcp_inspect will skip hash checks for assets which are bigger than 10 GB. Use a number and an optional symbol (```KB```, ```MB```, ```GB```) to set the limit. Thanks to Mattias Mattsson for suggesting the feature.
+Here [dcp_inspect](https://github.com/wolfgangw/backports#readme) will skip hash checks for assets which are bigger than 10 GB. Use a number and an optional symbol (```KB```, ```MB```, ```GB```) to set the limit. Thanks to Mattias Mattsson for suggesting the feature.
 
 * Standalone version packages might not include some or all of the assets a VF CPL references. If run on the VF package alone [dcp_inspect](https://github.com/wolfgangw/backports#readme) will report errors regarding these missing assets. If you have the OV and the VF package sitting next to each other you can use the ```--as-asset-store``` option to merge all mapped assets and check if the VF references will be satisfied:
 
 ```bash
 dcp_inspect --as-asset-store DCP_TEST
 ```
+
+* Run [dcp_inspect](https://github.com/wolfgangw/backports#readme) in a wide terminal. It prints some long lines and reading these in a 80x24 sized terminal is no fun at all. E.g. I use a fullscreen 200x50 terminal.
 
 <a name="dcp-inspect-errors"/>
 ### How to read and interpret [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s error messages
