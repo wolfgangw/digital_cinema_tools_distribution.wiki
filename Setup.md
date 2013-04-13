@@ -24,9 +24,8 @@ When finished run `exec $SHELL` and you're done.
 * So far this setup has been tested successfully on
     * Ubuntu 12.10, 12.04 and 11.10 (all Desktop variants)
     * Debian 6.0.4 (Squeezy)
-    * Fedora 16
+    * Fedora 18, 16 (See a note on Fedora 18 below)
     * openSUSE 12.1
-    * Ubuntu 10.04 Desktop: Digital cinema tools are working just fine on 10.04. Installation of Ubuntu 10.04 is not recommended, though, as the distribution is over 2 years old now. Use the latest 12.04 instead.
 
 * On the first run you will be asked for your password. This is required to install some basic packages from distribution sources.
 
@@ -40,7 +39,7 @@ When finished run `exec $SHELL` and you're done.
 
     * Ubuntu 12.04 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
     * Debian 6.0.4 Squeezy ([32 bit](http://cdimage.debian.org/debian-cd/6.0.4/i386/iso-cd/debian-6.0.4-i386-netinst.iso)) ([64 bit](http://cdimage.debian.org/debian-cd/6.0.4/amd64/iso-cd/debian-6.0.4-amd64-netinst.iso)) ([Other Debian Downloads](http://www.debian.org/releases/stable/debian-installer/))
-    * Fedora 16 ([32 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/i686/Fedora-16-i686-Live-Desktop.iso)) ([64 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/16/Live/x86_64/Fedora-16-x86_64-Live-Desktop.iso)) ([Other Fedora Downloads](http://fedoraproject.org/en/get-fedora-options))
+    * Fedora 18 ([64 bit](http://download.fedoraproject.org/pub/fedora/linux/releases/18/Live/x86_64/Fedora-18-x86_64-Live-Desktop.iso)) ([Other Fedora Downloads](http://http://fedoraproject.org/en/get-fedora-options)). Short note on Fedora 18: When testing in a virtualbox there was a package conflict which didn't get resolved automatically. Had to run ```yum remove audit``` as root before running the setup script. Might be a temporary yum sloppiness, might go away or not. [Let me know](https://github.com/wolfgangw) if you run into issues with this.
     * openSUSE 12.1 ([Downloads](http://software.opensuse.org/121/en))
 
 * Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of distribution packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too. See the next bullet for what to do in that case.
