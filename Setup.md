@@ -1,6 +1,6 @@
 [What is this?](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki)
 
-### Ubuntu / Debian / openSUSE
+### Ubuntu / Debian / openSUSE / Linux Mint
 
 Open a terminal and run
 
