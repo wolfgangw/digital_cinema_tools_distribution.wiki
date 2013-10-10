@@ -1,6 +1,6 @@
 [What is this?](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki)
 
-### Ubuntu / Debian / openSUSE / Linux Mint
+### Ubuntu / Debian / Linux Mint / Raspbian / openSUSE
 
 Open a terminal and run
 
@@ -27,6 +27,7 @@ When finished run `exec $SHELL` and you're done.
     * Fedora 18, 16 (See a note on Fedora 18 below)
     * openSUSE 12.1
     * Linux Mint 15
+    * Raspbian (Debian 7.0)
 
 * On the first run you will be asked for your password. This is required to install some basic packages from distribution sources.
 
@@ -35,6 +36,8 @@ When finished run `exec $SHELL` and you're done.
 * Setup will install a couple of system-wide packages and will require root privileges to do that (it drops those privileges immediately after). Everything else will be installed into `~/.digital_cinema_tools`, neat and tidy. Don't mess around in there or you're on your own.
 
 * Setup will take ~ 10 minutes on a 2-core machine, assuming a contemporary network connection (the longest step will be the ruby build, just hang on while it churns along). You don't have to stay around for that time. If required setup will ask early for your password, do its thing and finish off with a message telling you to run `exec $SHELL` (if required).
+
+* On a Raspberry Pi, on the other hand, setup will take ~ 3 hours :)
 
 * If you don't have a linux system: Install one, it's easy. You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as a parallel boot option, next to your Other OS's (recommended):
 
