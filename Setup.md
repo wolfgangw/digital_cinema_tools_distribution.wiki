@@ -39,6 +39,7 @@ When finished run `exec $SHELL` and you're done.
 
 * On a Raspberry Pi, on the other hand, setup will take ~ 3 hours :)
 
+<a name="install-a-linux-system">
 * If you don't have a linux system: Install one, it's easy. You can do this in a [Virtualbox](https://www.virtualbox.org/) (available for all 3 major platforms) or as a parallel boot option, next to your Other OS's (recommended):
 
     * Ubuntu 12.04 Desktop ([32 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=32&release=latest)) ([64 bit](http://www.ubuntu.com/start-download?distro=desktop&bits=64&release=latest)) ([Other Ubuntu Downloads](http://www.ubuntu.com/download/ubuntu/download))
