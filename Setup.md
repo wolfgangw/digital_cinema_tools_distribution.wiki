@@ -19,6 +19,7 @@ When finished run `exec $SHELL` and you're done.
 
 ### Notes
 
+* [How to keep up-to-date](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-dct-update)
 * First steps: See [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools)
 
 * So far this setup has been tested successfully on
