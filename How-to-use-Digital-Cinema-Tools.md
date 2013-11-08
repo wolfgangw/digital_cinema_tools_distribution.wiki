@@ -185,6 +185,21 @@ and
 
 The latter 2 shouldn't occur but if they do your installation is borked. Rerun `digital-cinema-tools-setup` to repair.
 
+Then there are
+
+* 7 : The argument for the --hash-limit option is invalid. See dcp_inspect --help
+* 8 : Could not write logfile
+* 9 : File access error
+* 10 : Requested logfile exists and [dcp_inspect](https://github.com/wolfgangw/backports#readme) refuses to overwrite (Use --overwrite-logfile or -L to overwrite)
+* 11 : Failed to load a required ruby gem
+* 12 : Required shell command not found
+
+The next three are related to autolog (export DCP_INSPECT_AUTOLOG=true and set DCP_INSPECT_DIR to a writable location to have [dcp_inspect](https://github.com/wolfgangw/backports#readme) automatically write a logfile to that location for every run):
+
+* 13 : Autolog requested but DCP_INSPECT_DIR is not set
+* 14 : Could not write to DCP_INSPECT_DIR
+* 15 : Could not write autolog
+
 <a name="kdm-decrypt"/>
 ## kdm-decrypt.rb
 
