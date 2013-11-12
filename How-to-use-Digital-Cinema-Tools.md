@@ -96,6 +96,13 @@ for a full-blown report about the package in `DCP_TEST`. See [Examples](https://
 <a name="dcp-inspect-tips"/>
 ### Tips
 
+* How to set up autolog: [dcp_inspect](https://github.com/wolfgangw/backports#readme) can -- apart from the standard logfile output you request with the ```--logfile <path>``` option -- automatically generate a logfile for each run. Add these 2 lines to your ```.bashrc```:
+
+```bash
+export DCP_INSPECT_DIR=$HOME/dcp_inspect # This is an example location
+export DCP_INSPECT_AUTOLOG=true
+```
+
 * When run without any options [dcp_inspect](https://github.com/wolfgangw/backports#readme) will perform full-on integrity checks, including the costly hash checks. Meaning it will have to churn through dozens if not a couple hundreds of Gigabytes. That takes time. Sometimes all you want is a quick overview of what the compositions in a package are made up of. In that case use the ```--no-hash```option:
 
 ```bash
