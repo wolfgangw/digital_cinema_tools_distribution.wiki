@@ -11,6 +11,7 @@
 * [kdm-decrypt.rb](#kdm-decrypt)
     * [How to decrypt a KDM's content](#kdm-decrypt)
 * [Miscellaneous](#misc)
+    * [Dolby's CP650/750 Main Fader Knob and how to adjust for 7.0](#db-adjust-for-dolby-fader-ref)
     * [How to keep digital cinema tools up-to-date](#dct-update)
 
 ---
@@ -224,6 +225,25 @@ Like always with long paths or filenames: Use tab completion in your terminal to
 
 <a name="misc"/>
 ## Miscellaneous
+
+<a name="db-adjust-for-dolby-fader-ref"/>
+### Dolby's CP650/750 Main Fader Knob and how to adjust for 7.0
+
+Cinema theater sound systems are setup such that rotating the Dolby CP650/750 Main Fader Knob to 7.0 will result in suitable sound pressure levels -- provided the input audio yields correct levels. Here's a crucial part of the PA and room calibration: Feed -20 dBFS pink noise into the system and adjust amplifiers until you measure 85 dBC SPL in a chosen spot in the room (while the Main Fader Knob is rotated to 7.0).
+
+The Dolby CP650/750 Main Fader Knob ranges from 0.0 (-90 dB) to 10.0 (+10 dB). At 7.0 the system will apply 0 dB attenuation/amplification. There are 2 linear parts with different slopes, joined by a knee at 4.0 (-10 dB)
+
+When you test in a cinema and find that you have to rotate the Main Fader Knob to something other than 7.0 in order to get suitable volume you may want to adjust your audio's levels. Using [db_adjust_for_dolby_fader_ref.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/blob/master/db_adjust_for_dolby_fader_ref.rb) will tell you by how much. E.g.
+
+```bash
+$ db_adjust_for_dolby_fader_ref.rb --input 4.5
+Dolby CP650/750 fader: You want to play at 7.0 (0.000 dB attenuation)
+Dolby CP650/750 fader: You're actually playing at 4.5 (-8.333 dB attenuation)
+Dolby CP650/750 fader: In order to achieve 7.0 fader setting change levels by -8.333 dB
+```
+
+Run ```db_adjust_for_dolby_fader_ref.rb --help``` for usage notes.
+
 
 <a name="dct-update"/>
 ### How to keep [digital cinema tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki) up-to-date
