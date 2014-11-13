@@ -135,6 +135,8 @@ There are 2 answers: One is short and simple. The other is not short and a littl
 
 #### Here's the short answer:
 
+* [dcp_inspect](https://github.com/wolfgangw/backports#readme) will essentially produce 3 types of messages: Errors, hints and info. Errors you want to deal with, take back to your authoring system vendor or trigger in-house procedures' checks. Hints are mostly informational but with an edge. Read them and and pick whatever you can to maybe amend authoring procedures (e.g. package and composition naming). Info is purely informational.
+
 * If you get Schema errors go ask the authors/vendors of the DCP authoring tool to fix those. The examined package might still play fine on a digital cinema system. But you can't rely on it.
 
 * All other errors will quite likely mean that the examined package won't play. Go ask the packager to fix these issues.
@@ -153,14 +155,20 @@ Alas, it ain't that easy: One can think of the development of digital cinema up 
 
 This back and forth led to a bouquet of implementation variants, quirks and bad habits, though: Some systems will validate XML/MXF laxly or not at all and accept all kinds of creative packages (with undefined results). Others will do full validation and reject problematic packages entirely. Some systems will fail the intended validation in part, some in large parts.
 
-Some packaging facilities have collected all those quirks and oddities and turned them into bad habits. They are cherishing their collection of _trade secrets_ and produce packages that won't match specifications, won't pass XML Schema validation and yet play fine on most installations. _So what's the big deal then?_, you may ask.
+Some packaging facilities have collected all those quirks and oddities and turned them into bad habits. They are cherishing their collection of _trade secrets_ and produce packages that won't match specifications, won't pass XML Schema validation and yet play fine on most installations.
 
-[tbc ...]
+_So what's the big deal then?_, you may ask. And here's what:
+
+The only thing we can rely upon is a mid- to long-term convergence of all digital cinema systems towards full specifications compliance. That goes for authoring systems as well as playback systems. We are not there yet, not by a long shot. We will get there. But in order to achieve it we must insist on correct implementations down to the most minute details -- even if our DCPs ingest and playback just fine on any given legacy system.
+
+Please help by taking [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s error messages back to the authors of your DCP authoring system. Bug them about these issues, urge them to fix and amend whatever they can.
+
+See the short answer above for how to deal with [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s errors, hints and info. 
 
 <a name="dcp-inspect-verbosity"/>
 ### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s verbosity
 
-The default verbositiy level of [dcp_inspect](https://github.com/wolfgangw/backports#readme) is quite chatty. If you don't care for lots of UUIDs etc. flashing by use `--v info` (or `--verbosity info`). Other options are `quiet`, `errors` and `debug`.
+The default verbositiy level of [dcp_inspect](https://github.com/wolfgangw/backports#readme) is quite chatty. If you don't care for lots of UUIDs etc. flashing by use `--v info` (or `--verbosity info`). Other options are `quiet`, `errors`, `hints`, `debug` or `cpl`. Specify multiple cutouts like '-v errors,info' (Default: debug)
 
 ```bash
 dcp_inspect DCP_TEST -v info
