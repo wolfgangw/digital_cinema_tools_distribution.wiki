@@ -30,8 +30,8 @@ For some reason audio analysis hangs indefinitely on my win system. So for the t
 * [How to keep up-to-date](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-dct-update)
 * First steps: See [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools)
 
-* So far this setup has been tested successfully on
-    * Ubuntu 12.10, 12.04 and 11.10 (all Desktop variants)
+* This setup has been tested successfully on
+    * Ubuntu 14.04, 12.10, 12.04 and 11.10 (all Desktop variants)
     * Debian 6.0.4 (Squeezy)
     * Fedora 18, 16 (See a note on Fedora 18 below)
     * openSUSE 12.1

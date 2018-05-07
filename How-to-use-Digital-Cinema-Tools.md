@@ -11,6 +11,7 @@
 * [kdm-decrypt.rb](#kdm-decrypt)
     * [How to decrypt a KDM's content](#kdm-decrypt)
 * [Miscellaneous](#misc)
+    * [Dolby's CP650/750 Main Fader Knob and how to adjust for 7.0](#db-adjust-for-dolby-fader-ref)
     * [How to keep digital cinema tools up-to-date](#dct-update)
 
 ---
@@ -96,6 +97,13 @@ for a full-blown report about the package in `DCP_TEST`. See [Examples](https://
 <a name="dcp-inspect-tips"/>
 ### Tips
 
+* How to set up autolog: [dcp_inspect](https://github.com/wolfgangw/backports#readme) can -- apart from the standard logfile output you request with the ```--logfile <path>``` option -- automatically generate a logfile for each run. Add these 2 lines to your ```.bashrc```:
+
+```bash
+export DCP_INSPECT_DIR=$HOME/dcp_inspect # This is an example location
+export DCP_INSPECT_AUTOLOG=true
+```
+
 * When run without any options [dcp_inspect](https://github.com/wolfgangw/backports#readme) will perform full-on integrity checks, including the costly hash checks. Meaning it will have to churn through dozens if not a couple hundreds of Gigabytes. That takes time. Sometimes all you want is a quick overview of what the compositions in a package are made up of. In that case use the ```--no-hash```option:
 
 ```bash
@@ -127,6 +135,8 @@ There are 2 answers: One is short and simple. The other is not short and a littl
 
 #### Here's the short answer:
 
+* [dcp_inspect](https://github.com/wolfgangw/backports#readme) will essentially produce 3 types of messages: Errors, hints and info. Errors you want to deal with, take back to your authoring system vendor or trigger in-house procedures' checks. Hints are mostly informational but with an edge. Read them and and pick whatever you can to maybe amend authoring procedures (e.g. package and composition naming). Info is purely informational.
+
 * If you get Schema errors go ask the authors/vendors of the DCP authoring tool to fix those. The examined package might still play fine on a digital cinema system. But you can't rely on it.
 
 * All other errors will quite likely mean that the examined package won't play. Go ask the packager to fix these issues.
@@ -145,14 +155,20 @@ Alas, it ain't that easy: One can think of the development of digital cinema up 
 
 This back and forth led to a bouquet of implementation variants, quirks and bad habits, though: Some systems will validate XML/MXF laxly or not at all and accept all kinds of creative packages (with undefined results). Others will do full validation and reject problematic packages entirely. Some systems will fail the intended validation in part, some in large parts.
 
-Some packaging facilities have collected all those quirks and oddities and turned them into bad habits. They are cherishing their collection of _trade secrets_ and produce packages that won't match specifications, won't pass XML Schema validation and yet play fine on most installations. _So what's the big deal then?_, you may ask.
+Some packaging facilities have collected all those quirks and oddities and turned them into bad habits. They are cherishing their collection of _trade secrets_ and produce packages that won't match specifications, won't pass XML Schema validation and yet play fine on most installations.
 
-[tbc ...]
+_So what's the big deal then?_, you may ask. And here's what:
+
+The only thing we can rely upon is a mid- to long-term convergence of all digital cinema systems towards full specifications compliance. That goes for authoring systems as well as playback systems. We are not there yet, not by a long shot. We will get there. But in order to achieve it we must insist on correct implementations down to the most minute details -- even if our DCPs ingest and playback just fine on any given legacy system.
+
+Please help by taking [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s error messages back to the authors of your DCP authoring system. Bug them about these issues, urge them to fix and amend whatever they can.
+
+See the short answer above for how to deal with [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s errors, hints and info. 
 
 <a name="dcp-inspect-verbosity"/>
 ### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s verbosity
 
-The default verbositiy level of [dcp_inspect](https://github.com/wolfgangw/backports#readme) is quite chatty. If you don't care for lots of UUIDs etc. flashing by use `--v info` (or `--verbosity info`). Other options are `quiet`, `errors` and `debug`.
+The default verbositiy level of [dcp_inspect](https://github.com/wolfgangw/backports#readme) is quite chatty. If you don't care for lots of UUIDs etc. flashing by use `--v info` (or `--verbosity info`). Other options are `quiet`, `errors`, `hints`, `debug` or `cpl`. Specify multiple cutouts like '-v errors,info' (Default: debug)
 
 ```bash
 dcp_inspect DCP_TEST -v info
@@ -217,6 +233,25 @@ Like always with long paths or filenames: Use tab completion in your terminal to
 
 <a name="misc"/>
 ## Miscellaneous
+
+<a name="db-adjust-for-dolby-fader-ref"/>
+### Dolby's CP650/750 Main Fader Knob and how to adjust for 7.0
+
+Cinema theater sound systems are setup such that rotating the Dolby CP650/750 Main Fader Knob to 7.0 will result in suitable sound pressure levels -- provided the input audio yields correct levels. Here's a crucial part of the PA and room calibration: Feed -20 dBFS pink noise into the system and adjust amplifiers until you measure 85 dBC SPL in a chosen spot in the room (while the Main Fader Knob is rotated to 7.0).
+
+The Dolby CP650/750 Main Fader Knob ranges from 0.0 (-90 dB) to 10.0 (+10 dB). At 7.0 the system will apply 0 dB attenuation/amplification. There are 2 linear parts with different slopes, joined by a knee at 4.0 (-10 dB)
+
+When you test in a cinema and find that you have to rotate the Main Fader Knob to something other than 7.0 in order to get suitable volume you may want to adjust your audio's levels. Using [db_adjust_for_dolby_fader_ref.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/blob/master/db_adjust_for_dolby_fader_ref.rb) will tell you by how much. E.g.
+
+```bash
+$ db_adjust_for_dolby_fader_ref.rb --input 4.5
+Dolby CP650/750 fader: You want to play at 7.0 (0.000 dB attenuation)
+Dolby CP650/750 fader: You're actually playing at 4.5 (-8.333 dB attenuation)
+Dolby CP650/750 fader: In order to achieve 7.0 fader setting change levels by -8.333 dB
+```
+
+Run ```db_adjust_for_dolby_fader_ref.rb --help``` for usage notes.
+
 
 <a name="dct-update"/>
 ### How to keep [digital cinema tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki) up-to-date
