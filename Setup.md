@@ -17,6 +17,14 @@ Open a terminal and run
 Mind the `&&` and the `sLO` switches (that's a capital `O`, not a zero).
 When finished run `exec $SHELL` and you're done.
 
+### Windows 10
+
+* Activate 'Windows Subsystem for Linux' (WSL) in Control Panel > Programs > Turn Windows Features On or Off
+* Install Ubuntu app from Microsoft Store and launch it. First time around you will be asked to enter a username and password
+* Run `wget http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup` (Mind the `&&` in there. When finished run `exec $SHELL` and you're done)
+
+For some reason audio analysis hangs indefinitely on my win system. So for the time being I'm using `dcp_inspect`'s option `--no-audio-analysis` (`--na`)
+
 ### Notes
 
 * [How to keep up-to-date](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-dct-update)

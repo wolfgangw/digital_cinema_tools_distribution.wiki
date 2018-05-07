@@ -10,11 +10,7 @@ Tools included:
 
 * [asdcplib](http://www.cinecert.com/asdcplib/) is a set of file access objects that offer simplified access to files conforming to the standards published by the SMPTE D-Cinema Technology Committee 21DC.
 
-* [OpenJPEG](http://www.openjpeg.org) is an open-source JPEG 2000 codec. The library covers profiles required in Digital Cinema.
-
 * [dcp_inspect](https://github.com/wolfgangw/backports#readme) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes [integrity checks, asset inspection, schema validation, signature and certificate verification and composition summarization](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect). Basically anyone who needs an overview or needs to establish the validity of a digital cinema package can put [dcp_inspect](https://github.com/wolfgangw/backports#readme) to good use.
-
-* [cinemaslides](https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides) is an app to create DCP slideshows. It has proof-of-concept code for building encrypted packages and generating KDMs. Please consider contributing test reports to [Testing encrypted DCPs and KDMs](https://github.com/wolfgangw/digital_cinema_tools/wiki/Testing-encrypted-DCPs-and-KDMs), a server matrix which lists feedback on ingest and playback of encrypted (and signed) packages and KDMs made with open source tools.
 
 * [kdm-decrypt.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key.
 
