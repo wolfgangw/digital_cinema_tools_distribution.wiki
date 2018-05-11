@@ -14,11 +14,11 @@ Tools included:
 
 * [kdm-decrypt.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key.
 
-* [db_adjust_for_dolby_fader_ref.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-db-adjust-for-dolby-fader-ref) helps to figure out the required level change when targeting a Dolby CP650/750 Main Fader Knob setting of 7.0 and your audio is either too loud or too low with this setting.
+* [db_adjust_for_dolby_fader_ref.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-db-adjust-for-dolby-fader-ref) helps to figure out the required level change when targeting a specific Dolby CP650/750 Main Fader Knob setting and your audio is either too loud or too low.
 
 * [xsd-check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb) is a stand-alone tool to check Assetmaps, PKLs, CPLs and KDMs. It will report schema errors which in turn you can feed back to the entities who provided you with the files in question.
 
-* Point [dc_crypto_context.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb) at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with [make-dc-certificate-chain.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb). You will want to tweak the code if you intend to use these in production, of course.
+* Point [dc_crypto_context.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb) at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with [make-dc-certificate-chain.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb). You will want to tweak the code if you intend to use these in production.
 
 * [signature_check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb) allows you to quickly check whether a signed digital cinema metafile (PackingList, CompositionPlaylist, KDM) is intact.
 
