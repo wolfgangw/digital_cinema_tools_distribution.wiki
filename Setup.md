@@ -4,7 +4,7 @@
 
 Open a terminal and run
 
-`wget http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+`wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
 Mind the `&&` in there. When finished run `exec $SHELL` and you're done.
 
@@ -12,7 +12,7 @@ Mind the `&&` in there. When finished run `exec $SHELL` and you're done.
 
 Open a terminal and run
 
-`curl -sLO http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+`curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
 Mind the `&&` and the `sLO` switches (that's a capital `O`, not a zero).
 When finished run `exec $SHELL` and you're done.
@@ -21,7 +21,7 @@ When finished run `exec $SHELL` and you're done.
 
 * Activate 'Windows Subsystem for Linux' (WSL) in Control Panel > Programs > Turn Windows Features On or Off
 * Install Ubuntu app from Microsoft Store and launch it. First time around you will be asked to enter a username and password
-* Run `wget http://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup` (Mind the `&&` in there. When finished run `exec $SHELL` and you're done)
+* Run `wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup` (Mind the `&&` in there. When finished run `exec $SHELL` and you're done)
 
 For some reason audio analysis hangs indefinitely on my windows system. So for the time being I'm using `dcp_inspect`'s option `--no-audio-analysis` (`--na`)
 
@@ -40,7 +40,7 @@ For some reason audio analysis hangs indefinitely on my windows system. So for t
 
 * On a Raspberry Pi, on the other hand, setup will take ~ 3 hours :)
 
-* Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](http://xkcd.com/908/) at any given moment. Apart from installing a bunch of distribution packages it will try and build some digital cinema-specific libraries and that can [fail](http://xkcd.com/376/), too. See the next bullet for what to do in that case.
+* Setup needs to get a lot of stuff over the network, from a number of hosts, which can be [down](https://xkcd.com/908/) at any given moment. Apart from installing a bunch of distribution packages it will try and build some digital cinema-specific libraries and that can [fail](https://xkcd.com/376/), too. See the next bullet for what to do in that case.
 
 * Setup will tell you about any errors and you can safely re-run it when, for example, your network is back up. Type `digital` and hit your `TAB` key (this will complete to `digital-cinema-tools-setup`) to run the setup script again.
 
