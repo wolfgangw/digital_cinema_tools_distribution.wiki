@@ -12,9 +12,11 @@
 
 ---
 <a name="dcp-inspect"/>
+
 ## [dcp_inspect](https://github.com/wolfgangw/backports#readme)
 
 <a name="dcp-inspect-basic"/>
+
 ### How to validate and inspect a DCP with [dcp_inspect](https://github.com/wolfgangw/backports#readme)
 
 Run
@@ -26,6 +28,7 @@ dcp_inspect DCP_TEST
 for a full-blown report about the package in `DCP_TEST`. See [Examples](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
 
 <a name="dcp-inspect-tips"/>
+
 ### Tips
 
 * How to set up autolog: [dcp_inspect](https://github.com/wolfgangw/backports#readme) can -- apart from the standard logfile output you request with the ```--logfile <path>``` option -- automatically generate a logfile for each run. Add these 2 lines to your ```.bashrc```:
@@ -60,6 +63,7 @@ dcp_inspect --as-asset-store DCP_TEST
 * Run [dcp_inspect](https://github.com/wolfgangw/backports#readme) in a wide terminal. It prints some long lines and reading these in a 80x24 sized terminal is no fun at all. E.g. I use a fullscreen 200x50 terminal.
 
 <a name="dcp-inspect-errors"/>
+
 ### How to read and interpret [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s error messages
 
 There are 2 answers: One is short and simple. The other is not short and a little less simple.
@@ -97,6 +101,7 @@ Please help by taking [dcp_inspect](https://github.com/wolfgangw/backports#readm
 See the short answer above for how to deal with [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s errors, hints and info. 
 
 <a name="dcp-inspect-verbosity"/>
+
 ### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s verbosity
 
 The default verbositiy level of [dcp_inspect](https://github.com/wolfgangw/backports#readme) is quite chatty. If you don't care for lots of UUIDs etc. flashing by use `--v info` (or `--verbosity info`). Other options are `quiet`, `errors`, `hints`, `debug` or `cpl`. Specify multiple cutouts like '-v errors,info' (Default: debug)
@@ -110,11 +115,13 @@ dcp_inspect DCP_TEST -v info
 See [Example output from dcp_inspect](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect) for more.
 
 <a name="dcp-inspect-author-verbosity"/>
+
 ### How to control [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s author's verbosity
 
 Every once in a while [Lu](http://wolfgangw.github.com/lu.html) tells me to shut it.
 
 <a name="dcp-inspect-exit-codes"/>
+
 ### How to use [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s exit codes
 
 Script exit codes are useful when you need to run a tool in conjunction with other tools and control flow based on the results. [dcp_inspect](https://github.com/wolfgangw/backports#readme) will return these exit codes:
@@ -148,6 +155,7 @@ The next three are related to autolog (export DCP_INSPECT_AUTOLOG=true and set D
 * 15 : Could not write autolog
 
 <a name="kdm-decrypt"/>
+
 ## kdm-decrypt.rb
 
 ### How to decrypt a KDM's content
@@ -163,9 +171,11 @@ where `<path to KDM file>` would be the path to the KDM generated above. This wi
 Like always with long paths or filenames: Use tab completion in your terminal to avoid typos (never ever literally type in a UUID, one of those long numbers which will show up in digital cinema filenames): Type `k_` and hit `TAB` to let bash automatically complete to the KDMs (long) filename.
 
 <a name="misc"/>
+
 ## Miscellaneous
 
 <a name="db-adjust-for-dolby-fader-ref"/>
+
 ### Dolby's CP650/750 Main Fader Knob and how to adjust for 7.0
 
 Cinema theater sound systems are setup such that rotating the Dolby CP650/750 Main Fader Knob to 7.0 will result in suitable sound pressure levels -- provided the input audio yields correct levels. Here's a crucial part of the PA and room calibration: Feed -20 dBFS pink noise into the system and adjust amplifiers until you measure 85 dBC SPL in a chosen spot in the room (while the Main Fader Knob is rotated to 7.0).
@@ -185,6 +195,7 @@ Run ```db_adjust_for_dolby_fader_ref.rb --help``` for usage notes.
 
 
 <a name="dct-update"/>
+
 ### How to keep [digital cinema tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki) up-to-date
 
 Run
