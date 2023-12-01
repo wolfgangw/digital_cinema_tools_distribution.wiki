@@ -23,8 +23,6 @@ When finished run `exec $SHELL` and you're done.
 * Install Ubuntu app from Microsoft Store and launch it. First time around you will be asked to enter a username and password
 * Run `wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup` (Mind the `&&` in there. When finished run `exec $SHELL` and you're done)
 
-For some reason audio analysis hangs indefinitely on my windows system. So for the time being I'm using `dcp_inspect`'s option `--no-audio-analysis` (`--na`)
-
 ### Notes
 
 * [How to keep up-to-date](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-dct-update)
