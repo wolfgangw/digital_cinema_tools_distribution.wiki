@@ -14,6 +14,7 @@ Requirements:
 
 - macOS Monterey (12) or higher
 - Command Line Tools (CLT) for Xcode (run `xcode-select --install` in a terminal)
+- `bash` shell (for the time being until Setup kinks are ironed out)
 - [Homebrew](https://brew.sh/), a nifty package manager for macOS
 
 Open a terminal and run
