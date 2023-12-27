@@ -4,7 +4,7 @@ Hi and welcome.
 
 This repository collects a bunch of tools related to Digital Cinema and an installer script. See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to install everything required. When you're done see [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools) for a quick guide.
 
-[Get in touch](http://git.io/wolfgangw) for questions and feedback.
+[Get in touch](https://github.com/wolfgangw) for questions and feedback.
 
 Tools included:
 
