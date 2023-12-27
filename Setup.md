@@ -14,7 +14,7 @@ Requirements:
 
 - macOS Monterey (12) or higher
 - Command Line Tools (CLT) for Xcode (run `xcode-select --install` in a terminal)
-- `bash` shell (for the time being until Setup kinks are ironed out)
+- `bash` shell (for the time being, until Setup kinks are ironed out)
 - [Homebrew](https://brew.sh/), a nifty package manager for macOS
 
 Open a terminal and run
@@ -22,7 +22,7 @@ Open a terminal and run
 `curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
 Mind the `&&` and the `sLO` switches (that's a capital `O`, not a zero).
-When finished run `exec $SHELL` and you're done.
+When finished run `exec /bin/bash` and you're done. This will change your current shell to `bash` (run `exit` to return to your default shell). Note that this is merely a workaround until macOS support is integrated better (wip).
 
 ### Fedora
 
