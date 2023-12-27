@@ -19,9 +19,10 @@ Requirements:
 
 Open a terminal and run
 
-`wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+`curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-Mind the `&&` in there. When finished run `exec $SHELL` and you're done.
+Mind the `&&` and the `sLO` switches (that's a capital `O`, not a zero).
+When finished run `exec $SHELL` and you're done.
 
 ### Fedora
 
