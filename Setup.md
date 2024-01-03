@@ -6,7 +6,12 @@ Open a terminal and run
 
 `wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-Mind the `&&` in there. When finished run `exec $SHELL` and you're done.
+### Windows 10
+
+* Activate 'Windows Subsystem for Linux' (WSL) in Control Panel > Programs > Turn Windows Features On or Off
+* Install the better [Terminal from Microsoft](https://www.microsoft.com/store/productId/9N0DX20HK701?ocid=pdpshare)
+* Install [Ubuntu](https://www.microsoft.com/store/productId/9PDXGNCFSCZV?ocid=pdpshare), again from Microsoft Store, and launch it. First time around you will be asked to enter a username and password
+* Run `wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
 ### macOS
 
@@ -21,7 +26,6 @@ Open a terminal and run
 
 `curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-Mind the `&&` and the `sLO` switches (that's a capital `O`, not a zero).
 When finished run `exec /bin/bash` and you're done. This will change your current shell to `bash` (run `exit` to return to your default shell). Note that this is merely a workaround until macOS support is integrated better (wip).
 
 ### Fedora
@@ -29,15 +33,6 @@ When finished run `exec /bin/bash` and you're done. This will change your curren
 Open a terminal and run
 
 `curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
-
-Mind the `&&` and the `sLO` switches (that's a capital `O`, not a zero).
-When finished run `exec $SHELL` and you're done.
-
-### Windows 10
-
-* Activate 'Windows Subsystem for Linux' (WSL) in Control Panel > Programs > Turn Windows Features On or Off
-* Install Ubuntu app from Microsoft Store and launch it. First time around you will be asked to enter a username and password
-* Run `wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup` (Mind the `&&` in there. When finished run `exec $SHELL` and you're done)
 
 ### Notes
 
