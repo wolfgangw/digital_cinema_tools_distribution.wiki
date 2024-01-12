@@ -12,7 +12,7 @@ Tools included:
 
 * [dcp_inspect](https://github.com/wolfgangw/backports#readme) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes [integrity checks, asset inspection, schema validation, signature and certificate verification and composition summarization](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect). Basically anyone who needs an overview or needs to establish the validity of a digital cinema package can put [dcp_inspect](https://github.com/wolfgangw/backports#readme) to good use.
 
-* [kdm-decrypt.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key.
+* [decrypt_kdm.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key.
 
 * [db_adjust_for_dolby_fader_ref.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-db-adjust-for-dolby-fader-ref) helps to figure out the required level change when targeting a specific Dolby CP650/750 Main Fader Knob setting and your audio is either too loud or too low.
 
