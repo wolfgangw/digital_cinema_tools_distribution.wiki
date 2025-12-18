@@ -31,12 +31,30 @@ for a full-blown report about the package in `DCP_TEST`. See [Examples](https://
 
 ### Tips
 
-* How to set up autolog: [dcp_inspect](https://github.com/wolfgangw/backports#readme) can -- apart from the standard logfile output you request with the ```--logfile <path>``` option -- automatically generate a logfile for each run. Add these 2 lines to your ```.bashrc```:
+* How to set up autolog: [dcp_inspect](https://github.com/wolfgangw/backports#readme) can - apart from the standard logfile output you request with the ```--logfile <path>``` option - automatically generate a logfile for each run. Add these 2 lines to your ```.bashrc```:
 
 ```bash
 export DCP_INSPECT_DIR=$HOME/dcp_inspect # This is an example location
 export DCP_INSPECT_AUTOLOG=true
 ```
+
+The generated autolog filenames will be composites of path elements, time info, app version and a random string, in order to generate unique autolog files for every inspection run, e.g.
+
+```bash
+___home___lu___dcps___Foo_FTR_F_EN-XX_NR_51_2K_STD_20200311_FAC_SMPTE_OV_2025-12-18-11-32-21-01-00_v120251218_80a1.dcp_inspect
+```
+
+If you want autolog filenames according to your inspection arg, so that e.g.
+`dcp_inspect Foo_FTR_F_EN-XX_NR_51_2K_STD_20200311_FAC_SMPTE_OV`
+would result in an autolog filename
+`Foo_FTR_F_EN-XX_NR_51_2K_STD_20200311_FAC_SMPTE_OV`
+you can add another line to your `.bashrc`:
+
+```bash
+export DCP_INSPECT_AUTOLOG_NAME_IS_BASENAME
+```
+
+Just make sure to be aware of the implications and pitfalls.
 
 * When run without any options [dcp_inspect](https://github.com/wolfgangw/backports#readme) will perform full-on integrity checks, including the costly hash checks. Meaning it will have to churn through dozens if not a couple hundreds of Gigabytes. That takes time. Sometimes all you want is a quick overview of what the compositions in a package are made up of. In that case use the ```--no-hash```option:
 
