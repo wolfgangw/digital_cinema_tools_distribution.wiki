@@ -31,6 +31,8 @@ for a full-blown report about the package in `DCP_TEST`. See [Examples](https://
 
 ### Tips
 
+* Use the ```--logfile``` option to make [dcp_inspect](https://github.com/wolfgangw/backports#readme) write a full log to a file. If requested the logfile will contain all of [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s messages, independent from the verbosity level you've set with ```-v``` or ```--verbosity```.
+
 * How to set up autolog: [dcp_inspect](https://github.com/wolfgangw/backports#readme) can - apart from the standard logfile output you request with the ```--logfile <path>``` option - automatically generate a logfile for each run. Add these 2 lines to your ```.bashrc```:
 
 ```bash
@@ -69,8 +71,6 @@ dcp_inspect --hash-limit 10GB DCP_TEST
 ```
 
 Here [dcp_inspect](https://github.com/wolfgangw/backports#readme) will skip hash checks for assets which are bigger than 10 GB. Use a number and an optional symbol (```KB```, ```MB```, ```GB```) to set the limit. Thanks to Mattias Mattsson for suggesting the feature.
-
-* Use the ```--logfile``` option to make [dcp_inspect](https://github.com/wolfgangw/backports#readme) write a full log to a file. If requested the logfile will contain all of [dcp_inspect](https://github.com/wolfgangw/backports#readme)'s messages, independent from the verbosity level you've set with ```-v``` or ```--verbosity```.
 
 * Standalone version packages might not include some or all of the assets a VF CPL references. If run on the VF package alone [dcp_inspect](https://github.com/wolfgangw/backports#readme) will report errors regarding these missing assets. If you have the OV and the VF package sitting next to each other you can use the ```--as-asset-store``` option to merge all mapped assets and check if the VF references will be satisfied:
 
