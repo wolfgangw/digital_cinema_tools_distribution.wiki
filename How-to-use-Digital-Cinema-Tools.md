@@ -53,7 +53,7 @@ would result in an autolog filename
 you can add another line to your `.bashrc`:
 
 ```bash
-export DCP_INSPECT_AUTOLOG_NAME_IS_BASENAME
+export DCP_INSPECT_AUTOLOG_NAME_IS_BASENAME=true
 ```
 
 Just make sure to be aware of the implications and pitfalls.
