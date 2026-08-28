@@ -18,7 +18,7 @@ Tools included:
 
 * [xsd-check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb) is a stand-alone tool to check Assetmaps, PKLs, CPLs and KDMs. It will report schema errors which in turn you can feed back to the entities who provided you with the files in question.
 
-* Point [dc_crypto_context.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb) at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with [make-dc-certificate-chain.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb). You will want to tweak the code if you intend to use these in production.
+* Point [dc_crypto_context.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb) at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a chain of compliant certificates with [make-dc-certificate-chain.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb).
 
 * [signature_check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb) allows you to quickly check whether a signed digital cinema metafile (PackingList, CompositionPlaylist, KDM) is intact.
 
