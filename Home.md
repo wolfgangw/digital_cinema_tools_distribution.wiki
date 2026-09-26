@@ -1,16 +1,6 @@
 ## Digital Cinema Tools Distribution
 
-Hi and welcome.
-
-This repository collects a bunch of tools related to Digital Cinema and an installer script. See [Setup](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup) to install everything required. When you're done see [How to use Digital Cinema Tools](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools) for a quick guide.
-
-[Get in touch](https://github.com/wolfgangw) for questions and feedback.
-
-Tools included:
-
-* [asdcplib](http://www.cinecert.com/asdcplib/) is a set of file access objects that offer simplified access to files conforming to the standards published by the SMPTE D-Cinema Technology Committee 21DC.
-
-* [dcp_inspect](https://github.com/wolfgangw/backports#readme) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes [integrity checks, asset inspection, schema validation, signature and certificate verification and composition summarization](https://github.com/wolfgangw/backports/wiki/Example-output-from-dcp_inspect). Basically anyone who needs an overview or needs to establish the validity of a digital cinema package can put [dcp_inspect](https://github.com/wolfgangw/backports#readme) to good use.
+* [dcp_inspect](https://dcpinspect.filmhaus.net) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes integrity checks, asset inspection, schema validation, signature and certificate verification and composition. Basically anyone who needs an overview or needs to establish the validity of a digital cinema package can put [dcp_inspect](https://dcpinspect.filmhaus.net) to good use.
 
 * [decrypt_kdm.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key.
 
@@ -27,3 +17,5 @@ Tools included:
     * [x509_inspect.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb) can be used to display information about those X.509 certificates.
 
 * [public_key_thumbprint](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/public_key_thumbprint.rb) will generate the thumbprint of the public key embedded in a X.509 certificate.
+
+[Get in touch](https://github.com/wolfgangw) for questions and feedback.
