@@ -5,8 +5,7 @@
 Open a terminal and run setup as your normal user:
 
 ```sh
-curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup
-bash digital-cinema-tools-setup
+curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup && bash digital-cinema-tools-setup
 ```
 
 Setup uses native repository packages, including `base-devel`, `mise`, `xerces-c`, `xmlsec`, `ffmpeg`, and `fd`. No AUR helper or AUR package is required. On Omarchy, missing packages are installed through `omarchy pkg add`; on Arch, through `sudo pacman -S --needed`.
