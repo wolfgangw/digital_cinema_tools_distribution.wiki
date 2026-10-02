@@ -49,17 +49,23 @@ Open a terminal and run
 
 `curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
+### Updates
+
+Run `digital-cinema-tools-setup --check-update` to check without installing. Run `digital-cinema-tools-setup` to update: it uses the latest published setup and matching tools in one run. There is no background polling.
+
+If your installed setup does not recognize these options, download it once using the installation command above. Update checks need curl or wget and network access. Developers can use `--no-self-update` to run their local setup copy.
+
 ### Uninstall
 
 Run:
 
 ```sh
-digital-cinema-tools-setup uninstall
+digital-cinema-tools-setup --uninstall
 ```
 
 Confirm with `y` to remove `~/.digital_cinema_tools` and recognized setup entries from `~/.bashrc` and `~/.inputrc`. Any files saved inside the installation directory are removed too. Open a new terminal afterwards.
 
-Shared system packages, mise-managed Rubies, user-edited shell entries, and unmarked `.gemrc` settings are left in place. No Ruby, network access, or sudo is needed to uninstall. A downloaded setup script also works: `bash digital-cinema-tools-setup uninstall`.
+Shared system packages, mise-managed Rubies, user-edited shell entries, and unmarked `.gemrc` settings are left in place. No Ruby, network access, or sudo is needed to uninstall. A downloaded setup script also works: `bash digital-cinema-tools-setup --uninstall`.
 
 ### Notes
 

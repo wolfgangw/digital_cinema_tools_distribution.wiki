@@ -222,6 +222,8 @@ Run
 digital-cinema-tools-setup
 ```
 
-in a terminal. The setup script will check if there are updates in the repository and install them for you.
+in a terminal. Setup runs the latest published installer and installs its matching tool revision in the same run. To check without installing, run `digital-cinema-tools-setup --check-update`.
+
+If your setup does not recognize `--check-update`, download the latest script once using the [Setup instructions](Setup).
 
 I don't do point releases so you want to update every once in a while to get the latest and greatest.
