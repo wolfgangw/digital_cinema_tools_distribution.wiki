@@ -5,12 +5,12 @@
 Open a terminal and run setup as your normal user:
 
 ```sh
-curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup && bash digital-cinema-tools-setup
+curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup
 ```
 
 Setup uses native repository packages, including `base-devel`, `mise`, `xerces-c`, `xmlsec`, `ffmpeg`, and `fd`. No AUR helper or AUR package is required. On Omarchy, missing packages are installed through `omarchy pkg add`; on Arch, through `sudo pacman -S --needed`.
 
-Setup reuses Ruby 3.4.6 from mise, or asks mise to download a prebuilt Ruby if it is missing. It does not change mise's active/global Ruby selection or compile a private Ruby. Tool-specific gems and asdcplib live under `~/.digital_cinema_tools`; asdcplib is built there when needed. Open a new Bash terminal after installation to pick up the command path. If you use another shell, add `~/.digital_cinema_tools/.bin` to its `PATH`.
+Setup reuses Ruby 3.4.6 from mise, or asks mise to download a prebuilt Ruby if it is missing. It does not change mise's active/global Ruby selection or compile a private Ruby. Tool-specific gems and asdcplib live under `~/.digital_cinema_tools`; asdcplib is built there when needed. Open a new terminal after installation to pick up the command path in Bash or zsh. If you use another shell, add `~/.digital_cinema_tools/.bin` to its `PATH`.
 
 If a package cannot be installed, setup shows the package-manager error. Resolve that error and rerun setup.
 
@@ -37,9 +37,9 @@ Requirements:
 
 Open a terminal and run
 
-`curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+`curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-Setup runs with the Bash included in macOS; your interactive shell stays unchanged. Open a new terminal afterwards and run the tools from your configured shell (zsh or Bash). Setup adds only a marked PATH entry to the appropriate startup file. If you use a custom `ZDOTDIR`, export it before running setup.
+Setup runs with the Bash included in macOS; your interactive shell stays unchanged. You do not need to switch to Bash to run `dcp_inspect` or the other tools. Open a new terminal afterwards and run the tools from your configured shell (zsh or Bash). Setup adds only a marked PATH entry to the appropriate startup file. If you use a custom `ZDOTDIR`, export it before running setup.
 
 The tools use an explicit Ruby launcher with isolated gems. Setup reuses its existing Ruby 3.4.6 or builds it under `~/.digital_cinema_tools` when absent; it does not change your Ruby manager or global Ruby selection.
 
@@ -47,7 +47,7 @@ The tools use an explicit Ruby launcher with isolated gems. Setup reuses its exi
 
 Open a terminal and run
 
-`curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+`curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
 ### Updates
 
