@@ -5,7 +5,7 @@
 Open a terminal and run setup as your normal user:
 
 ```sh
-curl -fL https://raw.githubusercontent.com/wolfgangw/digital_cinema_tools_distribution/master/digital-cinema-tools-setup -o digital-cinema-tools-setup
+curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup
 bash digital-cinema-tools-setup
 ```
 
