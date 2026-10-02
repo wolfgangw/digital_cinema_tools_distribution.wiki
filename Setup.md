@@ -33,20 +33,21 @@ Requirements:
 
 - macOS Monterey (12) or higher
 - Command Line Tools (CLT) for Xcode (run `xcode-select --install` in a terminal)
-- `bash` shell (for the time being, until Setup kinks are ironed out)
 - [Homebrew](https://brew.sh/), a nifty package manager for macOS
 
 Open a terminal and run
 
-`curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+`curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
-When finished run `exec /bin/bash` and you're done. This will change your current shell to `bash` (run `exit` to return to your default shell). Note that this is merely a workaround until macOS support is integrated better (wip).
+Setup runs with the Bash included in macOS; your interactive shell stays unchanged. Open a new terminal afterwards and run the tools from your configured shell (zsh or Bash). Setup adds only a marked PATH entry to the appropriate startup file. If you use a custom `ZDOTDIR`, export it before running setup.
+
+The tools use an explicit Ruby launcher with isolated gems. Setup reuses its existing Ruby 3.4.6 or builds it under `~/.digital_cinema_tools` when absent; it does not change your Ruby manager or global Ruby selection.
 
 ### Fedora
 
 Open a terminal and run
 
-`curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+`curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
 ### Updates
 
@@ -62,7 +63,7 @@ Run:
 digital-cinema-tools-setup --uninstall
 ```
 
-Confirm with `y` to remove `~/.digital_cinema_tools` and recognized setup entries from `~/.bashrc` and `~/.inputrc`. Any files saved inside the installation directory are removed too. Open a new terminal afterwards.
+Confirm with `y` to remove `~/.digital_cinema_tools` and recognized setup entries from recorded shell startup files, legacy `~/.bashrc`, and `~/.inputrc`. Any files saved inside the installation directory are removed too. Open a new terminal afterwards.
 
 Shared system packages, mise-managed Rubies, user-edited shell entries, and unmarked `.gemrc` settings are left in place. No Ruby, network access, or sudo is needed to uninstall. A downloaded setup script also works: `bash digital-cinema-tools-setup --uninstall`.
 
