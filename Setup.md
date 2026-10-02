@@ -9,9 +9,9 @@ curl -fL https://git.io/digital-cinema-tools-setup -o digital-cinema-tools-setup
 bash digital-cinema-tools-setup
 ```
 
-Setup uses native repository packages, including `base-devel`, `ruby-build`, `xerces-c`, `xmlsec`, `ffmpeg`, and `fd`. No AUR helper or AUR package is required. On Omarchy, missing packages are installed through `omarchy pkg add`; on Arch, through `sudo pacman -S --needed`.
+Setup uses native repository packages, including `base-devel`, `mise`, `xerces-c`, `xmlsec`, `ffmpeg`, and `fd`. No AUR helper or AUR package is required. On Omarchy, missing packages are installed through `omarchy pkg add`; on Arch, through `sudo pacman -S --needed`.
 
-Ruby 3.4.6 and asdcplib are built for these tools under `~/.digital_cinema_tools`. Allow time and disk space for compilation. Ruby launchers use that private runtime; setup does not change mise's Ruby selection, install gems into Arch's system Ruby, or add global rbenv initialization. Open a new Bash terminal after installation to pick up the command path. If you use another shell, add `~/.digital_cinema_tools/.bin` to its `PATH`.
+Setup reuses Ruby 3.4.6 from mise, or asks mise to download a prebuilt Ruby if it is missing. It does not change mise's active/global Ruby selection or compile a private Ruby. Tool-specific gems and asdcplib live under `~/.digital_cinema_tools`; asdcplib is built there when needed. Open a new Bash terminal after installation to pick up the command path. If you use another shell, add `~/.digital_cinema_tools/.bin` to its `PATH`.
 
 If a package cannot be installed, setup shows the package-manager error. Resolve that error and rerun setup.
 
@@ -48,6 +48,18 @@ When finished run `exec /bin/bash` and you're done. This will change your curren
 Open a terminal and run
 
 `curl -sLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+
+### Uninstall
+
+Run:
+
+```sh
+digital-cinema-tools-setup uninstall
+```
+
+Confirm with `y` to remove `~/.digital_cinema_tools` and recognized setup entries from `~/.bashrc` and `~/.inputrc`. Any files saved inside the installation directory are removed too. Open a new terminal afterwards.
+
+Shared system packages, mise-managed Rubies, user-edited shell entries, and unmarked `.gemrc` settings are left in place. No Ruby, network access, or sudo is needed to uninstall. A downloaded setup script also works: `bash digital-cinema-tools-setup uninstall`.
 
 ### Notes
 
