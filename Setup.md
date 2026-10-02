@@ -2,26 +2,18 @@
 
 ### Omarchy / Arch Linux
 
-On **Omarchy**, first complete a normal system update:
-
-```sh
-omarchy update
-```
-
-Reboot if the updater requests it. Then open a terminal and run setup as your normal user:
+Open a terminal and run setup as your normal user:
 
 ```sh
 curl -fL https://raw.githubusercontent.com/wolfgangw/digital_cinema_tools_distribution/master/digital-cinema-tools-setup -o digital-cinema-tools-setup
 bash digital-cinema-tools-setup
 ```
 
-On **plain Arch Linux**, run `sudo pacman -Syu` before the same download/setup commands.
-
-Setup uses native repository packages, including `base-devel`, `ruby-build`, `xerces-c`, `xmlsec`, `ffmpeg`, and `fd`. No AUR helper or AUR package is required. On Omarchy, missing packages are installed through `omarchy pkg add`; on Arch, through `sudo pacman -S --needed`. Setup does not refresh package databases separately or perform a system upgrade. Keeping the system fully updated first avoids [unsupported partial upgrades](https://wiki.archlinux.org/title/System_maintenance#Partial_upgrades_are_unsupported).
+Setup uses native repository packages, including `base-devel`, `ruby-build`, `xerces-c`, `xmlsec`, `ffmpeg`, and `fd`. No AUR helper or AUR package is required. On Omarchy, missing packages are installed through `omarchy pkg add`; on Arch, through `sudo pacman -S --needed`.
 
 Ruby 3.4.6 and asdcplib are built for these tools under `~/.digital_cinema_tools`. Allow time and disk space for compilation. Ruby launchers use that private runtime; setup does not change mise's Ruby selection, install gems into Arch's system Ruby, or add global rbenv initialization. Open a new Bash terminal after installation to pick up the command path. If you use another shell, add `~/.digital_cinema_tools/.bin` to its `PATH`.
 
-If pacman reports stale mirrors, key/signature problems, a database lock, or conflicting files, resolve the normal system-update/package problem first and rerun setup. Do not use `pacman -Sy` alone, disable signature checking, or force overwrites to get past it. If a rolling update later breaks a locally built Ruby or asdcplib shared-library dependency, rerun setup to rebuild the affected tool.
+If a package cannot be installed, setup shows the package-manager error. Resolve that error and rerun setup.
 
 ### Ubuntu / Debian / Linux Mint / Raspbian / openSUSE
 
