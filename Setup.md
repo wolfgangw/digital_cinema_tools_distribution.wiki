@@ -12,7 +12,9 @@ curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools
 
 Open a terminal and run
 
-`wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+```sh
+wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup
+```
 
 ### Windows 10
 
@@ -31,13 +33,17 @@ Requirements:
 
 Open a terminal and run
 
-`curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+```sh
+curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup
+```
 
 ### Fedora
 
 Open a terminal and run
 
-`curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+```sh
+curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup
+```
 
 ### Updates
 
