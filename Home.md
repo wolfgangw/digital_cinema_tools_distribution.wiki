@@ -1,6 +1,6 @@
 ## Digital Cinema Tools Distribution
 
-* [dcp_inspect](https://dcpinspect.filmhaus.net) is a tool for deep inspection and validation of digital cinema packages (DCP). This includes integrity checks, asset inspection, schema validation, signature and certificate verification and composition. Basically anyone who needs an overview or needs to establish the validity of a digital cinema package can put [dcp_inspect](https://dcpinspect.filmhaus.net) to good use.
+* [dcp_inspect](https://dcpinspect.filmhaus.net) is a CLI tool for deep inspection and validation of digital cinema packages (DCP). This includes integrity checks, asset inspection, schema validation, signature and certificate verification and composition.
 
 * [decrypt_kdm.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt) will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key.
 
@@ -17,5 +17,3 @@
     * [x509_inspect.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb) can be used to display information about those X.509 certificates.
 
 * [public_key_thumbprint](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/public_key_thumbprint.rb) will generate the thumbprint of the public key embedded in a X.509 certificate.
-
-[Get in touch](https://github.com/wolfgangw) for questions and feedback.
