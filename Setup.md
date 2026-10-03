@@ -2,7 +2,7 @@
 
 ### Omarchy / Arch Linux
 
-Open a terminal and run setup as your normal user:
+Open a terminal and run
 
 ```sh
 curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup
