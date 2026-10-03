@@ -10,7 +10,7 @@
 
 * Point [dc_crypto_context.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb) at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a chain of compliant certificates with [make-smpte-dc-certificate-chain.rb](https://github.com/wolfgangw/digital_cinema_tools_distribution/blob/master/make-smpte-dc-certificate-chain.rb).
 
-* [signature_check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb) allows you to quickly check whether a signed digital cinema metafile (PackingList, CompositionPlaylist, KDM) is intact.
+* [signature_check.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb) allows you to check whether a signed digital cinema metafile (PackingList, CompositionPlaylist, KDM) is intact.
 
 * [x509_extract.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb) and [x509_inspect.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb)
     * [x509_extract.rb](https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb) will extract the embedded X.509 certificates from signed digital cinema metafiles.
