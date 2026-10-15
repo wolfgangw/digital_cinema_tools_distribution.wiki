@@ -13,7 +13,7 @@ curl -fLO https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools
 Open a terminal and run
 
 ```sh
-wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup
+wget -O digital-cinema-tools-setup https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup
 ```
 
 ### Windows 10
@@ -21,7 +21,7 @@ wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setu
 * Activate 'Windows Subsystem for Linux' (WSL) in Control Panel > Programs > Turn Windows Features On or Off
 * Install the better [Terminal from Microsoft](https://www.microsoft.com/store/productId/9N0DX20HK701?ocid=pdpshare)
 * Install [Ubuntu](https://www.microsoft.com/store/productId/9PDXGNCFSCZV?ocid=pdpshare), again from Microsoft Store, and launch it. First time around you will be asked to enter a username and password
-* Run `wget https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
+* Run `wget -O digital-cinema-tools-setup https://git.io/digital-cinema-tools-setup && bash digital-cinema-tools-setup`
 
 ### macOS
 
